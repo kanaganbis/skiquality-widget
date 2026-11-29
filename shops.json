@@ -181,7 +181,24 @@
         8.5939
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "2133",
+          "name": "Meyer'S Sporthaus - Mietcenter am Bahnhof",
+          "lat": 46.637306,
+          "lng": 8.594952,
+          "address": "Gotthardstrasse 15, Bahnhof / railway station",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2133?referer=skiquality.com"
+        },
+        {
+          "id": "4698",
+          "name": "Meyer`s Sporthaus - Dorf",
+          "lat": 46.633301,
+          "lng": 8.596785,
+          "address": "Gotthardstrasse 62",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4698?referer=skiquality.com"
+        }
+      ]
     },
     "anzere": {
       "name": "Anzère",
@@ -190,7 +207,24 @@
         7.3833
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "3418",
+          "name": "Central Sports and friends",
+          "lat": 46.296009,
+          "lng": 7.396354,
+          "address": "Rte. de la Télécabine",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/3418?referer=skiquality.com"
+        },
+        {
+          "id": "4363",
+          "name": "Glycerine Sport",
+          "lat": 46.297169,
+          "lng": 7.3973,
+          "address": "5, route du Nord | Immeuble Crestan",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4363?referer=skiquality.com"
+        }
+      ]
     },
     "areches-beaufort": {
       "name": "Arêches-Beaufort ",
@@ -235,7 +269,48 @@
         1.4845
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "4048",
+          "name": "Esports Sant Moritz",
+          "lat": 42.569447,
+          "lng": 1.48777,
+          "address": "Carretera d’Arinsal, 16  Edifici Joan de Torne",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4048?referer=skiquality.com"
+        },
+        {
+          "id": "4049",
+          "name": "Esports Sant Moritz III(Pistes Arinsal)",
+          "lat": 42.572838,
+          "lng": 1.471151,
+          "address": "Carretera de les Pistes, Edifici Comallemple",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4049?referer=skiquality.com"
+        },
+        {
+          "id": "4050",
+          "name": "Esports Sant Moritz IV",
+          "lat": 42.568684,
+          "lng": 1.488124,
+          "address": "Ctra D'arinsal - Edifici Crest((next chairlift Josep Serra - Hotel Ushuaia)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4050?referer=skiquality.com"
+        },
+        {
+          "id": "554",
+          "name": "Pic Negre 2",
+          "lat": 42.57249,
+          "lng": 1.483928,
+          "address": "Crta. Gral  Edifici Can Jan (en front del telecabina)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/554?referer=skiquality.com"
+        },
+        {
+          "id": "555",
+          "name": "Pic Negre 3",
+          "lat": 42.572842,
+          "lng": 1.470502,
+          "address": "Pistes Arinsal (Cota 1900 peu de pistes) Edif. Comallemple",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/555?referer=skiquality.com"
+        }
+      ]
     },
     "arosa": {
       "name": "Arosa",
@@ -244,7 +319,24 @@
         9.6756
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "1912",
+          "name": "Carmenna Sport",
+          "lat": 46.781887,
+          "lng": 9.679601,
+          "address": "Poststrasse 62",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1912?referer=skiquality.com"
+        },
+        {
+          "id": "1842",
+          "name": "Carmenna Sport Waldhotel",
+          "lat": 46.781757,
+          "lng": 9.67743,
+          "address": "Waldhotel - Prätschlistrasse 38",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1842?referer=skiquality.com"
+        }
+      ]
     },
     "auris-en-oisans": {
       "name": "Auris-en-Oisans ",
@@ -441,7 +533,16 @@
         8.0564
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "514",
+          "name": "Mattig Sport",
+          "lat": 46.389885,
+          "lng": 8.06197,
+          "address": "Zentrum [Dorfmitte]/village centre",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/514?referer=skiquality.com"
+        }
+      ]
     },
     "briancon": {
       "name": "Briançon",
@@ -534,7 +635,16 @@
         1.5983
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "545",
+          "name": "Pic Negre 9",
+          "lat": 42.565853,
+          "lng": 1.601163,
+          "address": "Galeries del telecabina de  Canillo",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/545?referer=skiquality.com"
+        }
+      ]
     },
     "cauterets": {
       "name": "Cauterets",
@@ -686,7 +796,16 @@
         7.1264
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "2570",
+          "name": "Look Sport",
+          "lat": 46.030384,
+          "lng": 7.116007,
+          "address": "Route du lac 9",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2570?referer=skiquality.com"
+        }
+      ]
     },
     "chamrousse": {
       "name": "Chamrousse",
@@ -871,7 +990,32 @@
         7.4825
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "4156",
+          "name": "angel's sport",
+          "lat": 46.309142,
+          "lng": 7.472537,
+          "address": "route du rawyl 28",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4156?referer=skiquality.com"
+        },
+        {
+          "id": "1645",
+          "name": "Avalanche Pro Shop",
+          "lat": 46.312255,
+          "lng": 7.481237,
+          "address": "Place du Marché 5",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1645?referer=skiquality.com"
+        },
+        {
+          "id": "4205",
+          "name": "Decathlon Crans Montana",
+          "lat": 46.312108,
+          "lng": 7.479094,
+          "address": "Route du Rawyl 39",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4205?referer=skiquality.com"
+        }
+      ]
     },
     "crest-voland-cohennoz": {
       "name": "Crest-Voland Cohennoz ",
@@ -898,7 +1042,24 @@
         9.837
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "484",
+          "name": "Paarsenn Sports",
+          "lat": 46.808674,
+          "lng": 9.838965,
+          "address": "Promenade 159 - valley station/Talstation Parsennbahn",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/484?referer=skiquality.com"
+        },
+        {
+          "id": "3142",
+          "name": "Paarsenn Sports Davos, swissrent Filiale",
+          "lat": 46.79213,
+          "lng": 9.821261,
+          "address": "Bahnhof RhB-Talstation Jakobshornbahn/railway station RnB - valley station Jakobshornbahn",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/3142?referer=skiquality.com"
+        }
+      ]
     },
     "el-tarter": {
       "name": "El Tarter",
@@ -907,7 +1068,32 @@
         1.6512
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "546",
+          "name": "Pic Negre 4",
+          "lat": 42.577974,
+          "lng": 1.648796,
+          "address": "Hôtel Llop Gris - Aparcament petit estació del telecabina",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/546?referer=skiquality.com"
+        },
+        {
+          "id": "547",
+          "name": "Pic Negre 6",
+          "lat": 42.57807,
+          "lng": 1.648256,
+          "address": "Hôtel Llop Gris - Aparcament gran estació del telecabina",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/547?referer=skiquality.com"
+        },
+        {
+          "id": "7005",
+          "name": "Shusski 53",
+          "lat": 42.578697,
+          "lng": 1.65798,
+          "address": "Hotel Euro Esquí, Crta. general, 2",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/7005?referer=skiquality.com"
+        }
+      ]
     },
     "encamp": {
       "name": "Encamp",
@@ -916,7 +1102,24 @@
         1.5839
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "548",
+          "name": "Pic Negre 14",
+          "lat": 42.534798,
+          "lng": 1.587633,
+          "address": "Avinguda François Mitérrand,106  (en front del telecabina Funicamp)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/548?referer=skiquality.com"
+        },
+        {
+          "id": "7008",
+          "name": "Shusski 56",
+          "lat": 42.534959,
+          "lng": 1.58743,
+          "address": "Avda. François Mitterrand, 83",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/7008?referer=skiquality.com"
+        }
+      ]
     },
     "espace-roc-denfer": {
       "name": "Espace Roc d'Enfer ",
@@ -1109,7 +1312,16 @@
         1.7238
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "549",
+          "name": "Pic Negre 13",
+          "lat": 42.532632,
+          "lng": 1.701107,
+          "address": "Hôtel Grau Roig - Aparcament estació",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/549?referer=skiquality.com"
+        }
+      ]
     },
     "grimentz-zinal": {
       "name": "Grimentz-Zinal",
@@ -1127,7 +1339,16 @@
         8.041
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "471",
+          "name": "Bernet Sport",
+          "lat": 46.623547,
+          "lng": 8.036988,
+          "address": "Dorfstrasse 128",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/471?referer=skiquality.com"
+        }
+      ]
     },
     "gstaad": {
       "name": "Gstaad",
@@ -1136,7 +1357,16 @@
         7.29
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "4695",
+          "name": "Silver Sport Gstaad",
+          "lat": 46.4713,
+          "lng": 7.28524,
+          "address": "Lauenenstrasse 19",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4695?referer=skiquality.com"
+        }
+      ]
     },
     "hauteluce-val-joly": {
       "name": "Hauteluce Val Joly ",
@@ -1205,7 +1435,24 @@
         9.8818
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "2125",
+          "name": "ANDRIST Sport AG",
+          "lat": 46.867147,
+          "lng": 9.882391,
+          "address": "Alte Bahnhofstrasse 4, 7250 Klosters",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2125?referer=skiquality.com"
+        },
+        {
+          "id": "507",
+          "name": "Gotschna Sport",
+          "lat": 46.867332,
+          "lng": 9.882215,
+          "address": "Alte Bahnhofstrasse 5",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/507?referer=skiquality.com"
+        }
+      ]
     },
     "la-chapelle-dabondance": {
       "name": "La Chapelle-d'Abondance ",
@@ -1334,7 +1581,56 @@
         1.4933
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "557",
+          "name": "Pic Negre 11",
+          "lat": 42.546593,
+          "lng": 1.514107,
+          "address": "Avinguda Sant Antoni, 5 (sortida del telecabina)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/557?referer=skiquality.com"
+        },
+        {
+          "id": "558",
+          "name": "Pic Negre 12",
+          "lat": 42.546221,
+          "lng": 1.513882,
+          "address": "Avinguda Sant Antoni, 6  (sortida del telecabina)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/558?referer=skiquality.com"
+        },
+        {
+          "id": "4106",
+          "name": "Pic Negre 19",
+          "lat": 42.532948,
+          "lng": 1.524235,
+          "address": "Centre esportiu Anyós Park",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4106?referer=skiquality.com"
+        },
+        {
+          "id": "7013",
+          "name": "Pic Negre 21",
+          "lat": 42.548298,
+          "lng": 1.513336,
+          "address": "Avinguda del Ravell, 1, AD400 La Massana",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/7013?referer=skiquality.com"
+        },
+        {
+          "id": "7006",
+          "name": "Shusski 54",
+          "lat": 42.547051,
+          "lng": 1.513827,
+          "address": "Av. del Ravell, 1",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/7006?referer=skiquality.com"
+        },
+        {
+          "id": "7009",
+          "name": "Shusski 61",
+          "lat": 42.547321,
+          "lng": 1.513512,
+          "address": "Av. del Ravell, 1",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/7009?referer=skiquality.com"
+        }
+      ]
     },
     "la-mongie": {
       "name": "La Mongie",
@@ -1694,7 +1990,16 @@
         7.2235
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "1252",
+          "name": "Happy Sport",
+          "lat": 46.080536,
+          "lng": 7.21296,
+          "address": "Route de Verbier 22",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1252?referer=skiquality.com"
+        }
+      ]
     },
     "le-corbier": {
       "name": "Le Corbier ",
@@ -1873,7 +2178,24 @@
         7.4428
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "4747",
+          "name": "Bergluft Sport Lenk",
+          "lat": 46.457163,
+          "lng": 7.442262,
+          "address": "Rawilstrasse 6",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4747?referer=skiquality.com"
+        },
+        {
+          "id": "4752",
+          "name": "Nordic Zentrum Lenk",
+          "lat": 46.441874,
+          "lng": 7.456655,
+          "address": "Metschbahnparkplatz",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4752?referer=skiquality.com"
+        }
+      ]
     },
     "les-2-alpes": {
       "name": "Les 2 Alpes ",
@@ -2286,7 +2608,16 @@
         7.15
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "2038",
+          "name": "Diablerets Passe Montagne",
+          "lat": 46.3522,
+          "lng": 7.153494,
+          "address": "Rue de la Gare 50",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2038?referer=skiquality.com"
+        }
+      ]
     },
     "les-gets": {
       "name": "Les Gets",
@@ -2579,7 +2910,16 @@
         7
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "519",
+          "name": "Hefti Sport",
+          "lat": 46.34716,
+          "lng": 7.017559,
+          "address": "Route du Belvédère 3",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/519?referer=skiquality.com"
+        }
+      ]
     },
     "megeve": {
       "name": "Megève ",
@@ -2615,14 +2955,6 @@
       ],
       "zoom": 13,
       "shops": [
-        {
-          "id": "360",
-          "name": "Alp'sports",
-          "lat": 45.399258,
-          "lng": 6.573983,
-          "address": "Galerie Commerciale Plateau de Morel",
-          "website": "https://www.alpy.com/fr/location-ski/parameters/360?referer=skiquality.com"
-        },
         {
           "id": "4187",
           "name": "AUDACIUS SHOP",
@@ -2686,6 +3018,14 @@
           "lng": 6.57208,
           "address": "Résidence Odalys-Le Hameau du Mottaret",
           "website": "https://www.alpy.com/fr/location-ski/parameters/2187?referer=skiquality.com"
+        },
+        {
+          "id": "360",
+          "name": "Sport 2000 Alp'sports",
+          "lat": 45.399258,
+          "lng": 6.573983,
+          "address": "Galerie Commerciale Plateau de Morel",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/360?referer=skiquality.com"
         },
         {
           "id": "3553",
@@ -2832,7 +3172,24 @@
         6.8167
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "520",
+          "name": "Snowline",
+          "lat": 46.236679,
+          "lng": 6.85343,
+          "address": "Route de France 22",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/520?referer=skiquality.com"
+        },
+        {
+          "id": "1900",
+          "name": "Snowline 2",
+          "lat": 46.237461,
+          "lng": 6.85896,
+          "address": "Route de Bas-Vièze 4",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1900?referer=skiquality.com"
+        }
+      ]
     },
     "morillon": {
       "name": "Morillon ",
@@ -2965,7 +3322,16 @@
         7.3044
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "2760",
+          "name": "Sommet et Neige",
+          "lat": 46.181179,
+          "lng": 7.289921,
+          "address": "17 Chemin des cibles",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2760?referer=skiquality.com"
+        }
+      ]
     },
     "notre-dame-du-pre": {
       "name": "Notre-Dame-du-Pré ",
@@ -3052,7 +3418,120 @@
         1.7336
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "2211",
+          "name": "Casa Esqui - Anpa Ski",
+          "lat": 42.539627,
+          "lng": 1.733533,
+          "address": "39 avenue d'Encamp, Édifice Frontera Blanca",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2211?referer=skiquality.com"
+        },
+        {
+          "id": "4007",
+          "name": "Esport 2104",
+          "lat": 42.540619,
+          "lng": 1.7318,
+          "address": "Plaça dels Vaquers, 15",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4007?referer=skiquality.com"
+        },
+        {
+          "id": "551",
+          "name": "Pic Negre 15",
+          "lat": 42.541279,
+          "lng": 1.732124,
+          "address": "Carrer Bearn, 5  (hotel Kandahar)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/551?referer=skiquality.com"
+        },
+        {
+          "id": "1253",
+          "name": "Pic Negre 16",
+          "lat": 42.541556,
+          "lng": 1.73384,
+          "address": "Avd. d'Encamp, 13  (en font de taquilles)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1253?referer=skiquality.com"
+        },
+        {
+          "id": "2082",
+          "name": "Pic Negre 17",
+          "lat": 42.54142,
+          "lng": 1.732227,
+          "address": "Carrer Bearn, 12 -centre ciutat-",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2082?referer=skiquality.com"
+        },
+        {
+          "id": "4105",
+          "name": "Pic Negre 18",
+          "lat": 42.541184,
+          "lng": 1.733787,
+          "address": "Av. D´Encamp, 29",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4105?referer=skiquality.com"
+        },
+        {
+          "id": "4107",
+          "name": "Pic Negre 20",
+          "lat": 42.541844,
+          "lng": 1.733274,
+          "address": "Carrer Catalunya, 2",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4107?referer=skiquality.com"
+        },
+        {
+          "id": "7010",
+          "name": "Rentaski 80",
+          "lat": 42.539442,
+          "lng": 1.733476,
+          "address": "Av. Encamp, 39, Ed. Frontera Blanca",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/7010?referer=skiquality.com"
+        },
+        {
+          "id": "7011",
+          "name": "Rentaski 81",
+          "lat": 42.540885,
+          "lng": 1.731662,
+          "address": "Plaça dels Vaquers 8, 9, 10, Ed. Lake Placid",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/7011?referer=skiquality.com"
+        },
+        {
+          "id": "7003",
+          "name": "Shusski 51",
+          "lat": 42.540883,
+          "lng": 1.732152,
+          "address": "C/ Bearn, 7",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/7003?referer=skiquality.com"
+        },
+        {
+          "id": "3348",
+          "name": "Ski Pas 83",
+          "lat": 42.540749,
+          "lng": 1.731959,
+          "address": "Plaça Dels Vaquers,13",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/3348?referer=skiquality.com"
+        },
+        {
+          "id": "5090",
+          "name": "Ski Republic Bora Esports - Centre Station",
+          "lat": 42.541537,
+          "lng": 1.732245,
+          "address": "14 Carrer Bearn",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/5090?referer=skiquality.com"
+        },
+        {
+          "id": "2333",
+          "name": "Ski Republic Centre Station Snow Torb",
+          "lat": 42.539738,
+          "lng": 1.733471,
+          "address": "33 Avenue d'Encamp",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2333?referer=skiquality.com"
+        },
+        {
+          "id": "3814",
+          "name": "Zephyr Esports",
+          "lat": 42.541439,
+          "lng": 1.734144,
+          "address": "13 Avinguda d'Encamp, Local C",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/3814?referer=skiquality.com"
+        }
+      ]
     },
     "peisey-vallandry": {
       "name": "Peisey-Vallandry",
@@ -3311,7 +3790,16 @@
         7.2004
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "631",
+          "name": "Silver Sport",
+          "lat": 46.48864,
+          "lng": 7.207761,
+          "address": "Rue du Village 50",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/631?referer=skiquality.com"
+        }
+      ]
     },
     "saas-fee": {
       "name": "Saas-Fee",
@@ -3320,7 +3808,32 @@
         7.9283
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "1778",
+          "name": "Cesar Sport Alpin",
+          "lat": 46.106247,
+          "lng": 7.924844,
+          "address": "Dorfstrasse 12",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1778?referer=skiquality.com"
+        },
+        {
+          "id": "1780",
+          "name": "Cesar Sport Express",
+          "lat": 46.10342,
+          "lng": 7.926303,
+          "address": "Mischistrasse 16",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1780?referer=skiquality.com"
+        },
+        {
+          "id": "1245",
+          "name": "Egginer Sport",
+          "lat": 46.104141,
+          "lng": 7.92589,
+          "address": "Gletscherstrasse 3",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1245?referer=skiquality.com"
+        }
+      ]
     },
     "saas-grund": {
       "name": "Saas-Grund",
@@ -3329,7 +3842,16 @@
         7.9388
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "4800",
+          "name": "Burgener Ski Sport",
+          "lat": 46.12887,
+          "lng": 7.93715,
+          "address": "Saastalstrasse 199",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4800?referer=skiquality.com"
+        }
+      ]
     },
     "saint-colomban-des-villards": {
       "name": "Saint-Colomban-des-Villards ",
@@ -3500,7 +4022,16 @@
         7.6267
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "3212",
+          "name": "Sport 4000",
+          "lat": 46.219952,
+          "lng": 7.595847,
+          "address": "Vieux Village",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/3212?referer=skiquality.com"
+        }
+      ]
     },
     "saint-martin-de-belleville": {
       "name": "Saint-Martin-de-Belleville ",
@@ -3587,7 +4118,24 @@
         10.3697
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "4687",
+          "name": "Peer Sport",
+          "lat": 46.951229,
+          "lng": 10.371586,
+          "address": "Talstrasse 62",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4687?referer=skiquality.com"
+        },
+        {
+          "id": "1246",
+          "name": "Sot Punt Sport",
+          "lat": 46.950809,
+          "lng": 10.37186,
+          "address": "Talstrasse 65",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1246?referer=skiquality.com"
+        }
+      ]
     },
     "samoens": {
       "name": "Samoëns ",
@@ -3670,7 +4218,16 @@
         9.5325
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "3790",
+          "name": "Wasescha Sport Rent",
+          "lat": 46.596207,
+          "lng": 9.591912,
+          "address": "Veia Sandeilas 14",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/3790?referer=skiquality.com"
+        }
+      ]
     },
     "schoenried": {
       "name": "Schönried",
@@ -3679,7 +4236,16 @@
         7.271
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "4677",
+          "name": "Frautschi",
+          "lat": 46.503267,
+          "lng": 7.291607,
+          "address": "Grubenstrasse 132",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4677?referer=skiquality.com"
+        }
+      ]
     },
     "scuol": {
       "name": "Scuol",
@@ -3688,7 +4254,16 @@
         10.3022
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "4218",
+          "name": "Jon Sport Scuol",
+          "lat": 46.797424,
+          "lng": 10.299597,
+          "address": "Stradun 328A 7550 Scuol",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4218?referer=skiquality.com"
+        }
+      ]
     },
     "serre-chevalier": {
       "name": "Serre Chevalier ",
@@ -3877,7 +4452,32 @@
         1.6678
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "552",
+          "name": "Pic Negre 8",
+          "lat": 42.576983,
+          "lng": 1.666726,
+          "address": "Crta General de Soldeu a 100 mts del telecabina (centre poble)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/552?referer=skiquality.com"
+        },
+        {
+          "id": "7004",
+          "name": "Shusski 52",
+          "lat": 42.57659,
+          "lng": 1.668158,
+          "address": "Hotel Piolet, Crta. general 2",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/7004?referer=skiquality.com"
+        },
+        {
+          "id": "7007",
+          "name": "Shusski 55",
+          "lat": 42.576582,
+          "lng": 1.668158,
+          "address": "Crta. general, 2",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/7007?referer=skiquality.com"
+        }
+      ]
     },
     "super-besse": {
       "name": "Super Besse",
@@ -4519,7 +5119,16 @@
         7.2283
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "2397",
+          "name": "Backside Verbier",
+          "lat": 46.095055,
+          "lng": 7.23234,
+          "address": "Route de Ransou 191b",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2397?referer=skiquality.com"
+        }
+      ]
     },
     "veysonnaz": {
       "name": "Veysonnaz",
@@ -4528,7 +5137,16 @@
         7.32
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "526",
+          "name": "Sport Neige",
+          "lat": 46.194454,
+          "lng": 7.339844,
+          "address": "Route de Pra 23",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/526?referer=skiquality.com"
+        }
+      ]
     },
     "villard-de-lans---correncon": {
       "name": "Villard-de-Lans - Corrençon",
@@ -4579,7 +5197,16 @@
         7.0556
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "4689",
+          "name": "Sport’s House",
+          "lat": 46.298079,
+          "lng": 7.057111,
+          "address": "Rte des Hôtels 15",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4689?referer=skiquality.com"
+        }
+      ]
     },
     "zermatt": {
       "name": "Zermatt",
@@ -4588,7 +5215,24 @@
         7.7491
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "1902",
+          "name": "Azzurra Sport",
+          "lat": 46.018208,
+          "lng": 7.749266,
+          "address": "Riedstraße 10",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1902?referer=skiquality.com"
+        },
+        {
+          "id": "4155",
+          "name": "Decathlon Zermatt",
+          "lat": 46.021835,
+          "lng": 7.748689,
+          "address": "Hofmattstrasse 9",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4155?referer=skiquality.com"
+        }
+      ]
     },
     "zweisimmen": {
       "name": "Zweisimmen",
@@ -4597,7 +5241,16 @@
         7.3987
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "478",
+          "name": "Wittwer Sport",
+          "lat": 46.552906,
+          "lng": 7.372459,
+          "address": "Lenkstrasse 28B (Rinderbergbahn Talstation / valley station)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/478?referer=skiquality.com"
+        }
+      ]
     }
   }
 }
