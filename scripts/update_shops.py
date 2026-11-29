@@ -25,6 +25,10 @@ FEED_URL = "https://skiquality-alpy.doraine.workers.dev/"
 REFERER = "skiquality.com"
 # Garde-fou : on n'écrase rien si le total de magasins chute de plus de 20 %.
 MIN_RATIO = 0.8
+# Pays dont les magasins sont repris (France, Suisse, Andorre).
+COUNTRIES = ("FR", "CH", "AD")
+# Rayon des suggestions station -> ville Alpy pour les stations non reliées.
+SUGGEST_KM = 15
 REQUIRED = ["country", "lang", "id", "name", "latitude", "longitude", "town_id"]
 
 
@@ -39,7 +43,7 @@ def fetch_feed(url):
 
 
 def parse_feed(text):
-    """Retourne les magasins français (langue fr), dédoublonnés par id."""
+    """Retourne les magasins de COUNTRIES (langue fr), dédoublonnés par id."""
     text = text.lstrip("﻿")
     header = text.split("\n", 1)[0]
     delim = max(["\t", ";", ","], key=header.count)
@@ -51,7 +55,7 @@ def parse_feed(text):
         raise FeedError("Colonnes absentes du flux : " + ", ".join(missing))
     shops, seen = [], set()
     for row in reader:
-        if row.get("country") != "FR" or row.get("lang") != "fr":
+        if row.get("country") not in COUNTRIES or row.get("lang") != "fr":
             continue
         sid = (row.get("id") or "").strip()
         if not sid or sid in seen:
@@ -69,9 +73,10 @@ def parse_feed(text):
             "address": (row.get("street") or "").strip(),
             "town_id": (row.get("town_id") or "").strip(),
             "town": (row.get("town") or "").strip(),
+            "country": row.get("country"),
         })
     if not shops:
-        raise FeedError("Aucun magasin français dans le flux.")
+        raise FeedError("Aucun magasin FR / CH / AD dans le flux.")
     return shops
 
 
@@ -152,11 +157,35 @@ def rebuild(data, mapping, feed):
     new_towns = {}
     for s in feed:
         if s["town_id"] not in mapped_towns:
-            t = new_towns.setdefault(s["town_id"], [s["town"], 0])
+            t = new_towns.setdefault(s["town_id"], [s["town"], 0, s.get("country") or ""])
             t[1] += 1
-    report["new_towns"] = sorted(([k, v[0], v[1]] for k, v in new_towns.items()),
+    report["new_towns"] = sorted(([k, v[0], v[1], v[2]] for k, v in new_towns.items()),
                                  key=lambda x: -x[2])
+    report["suggestions"] = suggest_towns(stations, report["unmapped"], feed)
     return out, report
+
+
+def suggest_towns(stations, slugs, feed):
+    """Pour chaque station non reliée : villes Alpy ayant un magasin à moins de SUGGEST_KM.
+
+    Simple aide au remplissage de stations-towns.json, jamais appliquée automatiquement.
+    """
+    out = {}
+    for slug in slugs:
+        center = stations[slug].get("center")
+        if not center:
+            continue
+        towns = {}
+        for s in feed:
+            d = haversine(center[0], center[1], s["lat"], s["lng"]) / 1000
+            if d <= SUGGEST_KM:
+                t = towns.setdefault(s["town_id"], [s["town"], 0, d])
+                t[1] += 1
+                t[2] = min(t[2], d)
+        if towns:
+            out[slug] = sorted(([k, v[0], v[1], round(v[2], 1)] for k, v in towns.items()),
+                               key=lambda x: x[3])
+    return out
 
 
 def count_shops(data):
@@ -183,9 +212,19 @@ def summary(report, old_total, new_total):
         lines += ["**Stations sans ville Alpy associée (non mises à jour)** : "
                   + ", ".join(report["unmapped"]), ""]
     if report["new_towns"]:
-        lines.append("**Villes Alpy pas encore reliées à une station** (les plus fournies) :")
-        for tid, name, n in report["new_towns"][:25]:
-            lines.append("- %s (town_id %s) : %d magasins" % (name, tid, n))
+        fr = [t for t in report["new_towns"] if t[3] == "FR"][:25]
+        other = [t for t in report["new_towns"] if t[3] != "FR"]
+        lines.append("**Villes Alpy pas encore reliées à une station** "
+                     "(toutes hors France, les 25 plus fournies en France) :")
+        for tid, name, n, country in other + fr:
+            lines.append("- %s %s (town_id %s) : %d magasins" % (country, name, tid, n))
+        lines.append("")
+    if report.get("suggestions"):
+        lines.append("**Suggestions pour stations-towns.json** (villes avec un magasin "
+                     "à moins de %d km du centre de la station) :" % SUGGEST_KM)
+        for slug, towns in sorted(report["suggestions"].items()):
+            lines.append("- %s : %s" % (slug, " ; ".join(
+                "%s (town_id %s, %d magasins, %.1f km)" % (n, t, c, d) for t, n, c, d in towns[:5])))
         lines.append("")
     return "\n".join(lines)
 

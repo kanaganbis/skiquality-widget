@@ -174,6 +174,24 @@
         }
       ]
     },
+    "andermatt": {
+      "name": "Andermatt",
+      "center": [
+        46.6333,
+        8.5939
+      ],
+      "zoom": 13,
+      "shops": []
+    },
+    "anzere": {
+      "name": "Anzère",
+      "center": [
+        46.2667,
+        7.3833
+      ],
+      "zoom": 13,
+      "shops": []
+    },
     "areches-beaufort": {
       "name": "Arêches-Beaufort ",
       "center": [
@@ -209,6 +227,24 @@
           "website": "https://www.alpy.com/fr/location-ski/parameters/1228?referer=skiquality.com"
         }
       ]
+    },
+    "arinsal": {
+      "name": "Arinsal",
+      "center": [
+        42.5713,
+        1.4845
+      ],
+      "zoom": 13,
+      "shops": []
+    },
+    "arosa": {
+      "name": "Arosa",
+      "center": [
+        46.7794,
+        9.6756
+      ],
+      "zoom": 13,
+      "shops": []
     },
     "auris-en-oisans": {
       "name": "Auris-en-Oisans ",
@@ -398,6 +434,15 @@
         }
       ]
     },
+    "bettmeralp": {
+      "name": "Bettmeralp",
+      "center": [
+        46.3936,
+        8.0564
+      ],
+      "zoom": 13,
+      "shops": []
+    },
     "briancon": {
       "name": "Briançon",
       "center": [
@@ -481,6 +526,15 @@
           "website": "https://www.alpy.com/fr/location-ski/parameters/4258?referer=skiquality.com"
         }
       ]
+    },
+    "canillo": {
+      "name": "Canillo",
+      "center": [
+        42.5679,
+        1.5983
+      ],
+      "zoom": 13,
+      "shops": []
     },
     "cauterets": {
       "name": "Cauterets",
@@ -615,6 +669,24 @@
           "website": "https://www.alpy.com/fr/location-ski/parameters/322?referer=skiquality.com"
         }
       ]
+    },
+    "champery": {
+      "name": "Champéry",
+      "center": [
+        46.1767,
+        6.8706
+      ],
+      "zoom": 13,
+      "shops": []
+    },
+    "champex-lac": {
+      "name": "Champex-Lac",
+      "center": [
+        45.9736,
+        7.1264
+      ],
+      "zoom": 13,
+      "shops": []
     },
     "chamrousse": {
       "name": "Chamrousse",
@@ -792,6 +864,15 @@
         }
       ]
     },
+    "crans-montana": {
+      "name": "Crans-Montana",
+      "center": [
+        46.3119,
+        7.4825
+      ],
+      "zoom": 13,
+      "shops": []
+    },
     "crest-voland-cohennoz": {
       "name": "Crest-Voland Cohennoz ",
       "center": [
@@ -809,6 +890,33 @@
           "website": "https://www.alpy.com/fr/location-ski/parameters/328?referer=skiquality.com"
         }
       ]
+    },
+    "davos-dorf": {
+      "name": "Davos Dorf",
+      "center": [
+        46.8083,
+        9.837
+      ],
+      "zoom": 13,
+      "shops": []
+    },
+    "el-tarter": {
+      "name": "El Tarter",
+      "center": [
+        42.5604,
+        1.6512
+      ],
+      "zoom": 13,
+      "shops": []
+    },
+    "encamp": {
+      "name": "Encamp",
+      "center": [
+        42.5368,
+        1.5839
+      ],
+      "zoom": 13,
+      "shops": []
     },
     "espace-roc-denfer": {
       "name": "Espace Roc d'Enfer ",
@@ -994,6 +1102,42 @@
         }
       ]
     },
+    "grau-roig": {
+      "name": "Grau Roig",
+      "center": [
+        42.5424,
+        1.7238
+      ],
+      "zoom": 13,
+      "shops": []
+    },
+    "grimentz-zinal": {
+      "name": "Grimentz-Zinal",
+      "center": [
+        46.18,
+        7.58
+      ],
+      "zoom": 13,
+      "shops": []
+    },
+    "grindelwald": {
+      "name": "Grindelwald",
+      "center": [
+        46.624,
+        8.041
+      ],
+      "zoom": 13,
+      "shops": []
+    },
+    "gstaad": {
+      "name": "Gstaad",
+      "center": [
+        46.4756,
+        7.29
+      ],
+      "zoom": 13,
+      "shops": []
+    },
     "hauteluce-val-joly": {
       "name": "Hauteluce Val Joly ",
       "center": [
@@ -1053,6 +1197,15 @@
           "website": "https://www.alpy.com/fr/location-ski/parameters/2375?referer=skiquality.com"
         }
       ]
+    },
+    "klosters": {
+      "name": "Klosters",
+      "center": [
+        46.8784,
+        9.8818
+      ],
+      "zoom": 13,
+      "shops": []
     },
     "la-chapelle-dabondance": {
       "name": "La Chapelle-d'Abondance ",
@@ -1173,6 +1326,15 @@
           "website": "https://www.alpy.com/fr/location-ski/parameters/2322?referer=skiquality.com"
         }
       ]
+    },
+    "la-massana-pal": {
+      "name": "La Massana / Pal",
+      "center": [
+        42.5833,
+        1.4933
+      ],
+      "zoom": 13,
+      "shops": []
     },
     "la-mongie": {
       "name": "La Mongie",
@@ -1516,6 +1678,24 @@
         }
       ]
     },
+    "la-tzoumaz": {
+      "name": "La Tzoumaz",
+      "center": [
+        46.1166,
+        7.25
+      ],
+      "zoom": 13,
+      "shops": []
+    },
+    "le-chable": {
+      "name": "Le Châble",
+      "center": [
+        46.0295,
+        7.2235
+      ],
+      "zoom": 13,
+      "shops": []
+    },
     "le-corbier": {
       "name": "Le Corbier ",
       "center": [
@@ -1685,6 +1865,15 @@
           "website": "https://www.alpy.com/fr/location-ski/parameters/4208?referer=skiquality.com"
         }
       ]
+    },
+    "lenk-im-simmental": {
+      "name": "Lenk im Simmental",
+      "center": [
+        46.4572,
+        7.4428
+      ],
+      "zoom": 13,
+      "shops": []
     },
     "les-2-alpes": {
       "name": "Les 2 Alpes ",
@@ -2090,6 +2279,15 @@
         }
       ]
     },
+    "les-diablerets": {
+      "name": "Les Diablerets",
+      "center": [
+        46.35,
+        7.15
+      ],
+      "zoom": 13,
+      "shops": []
+    },
     "les-gets": {
       "name": "Les Gets",
       "center": [
@@ -2374,6 +2572,15 @@
         }
       ]
     },
+    "leysin": {
+      "name": "Leysin",
+      "center": [
+        46.34,
+        7
+      ],
+      "zoom": 13,
+      "shops": []
+    },
     "megeve": {
       "name": "Megève ",
       "center": [
@@ -2618,6 +2825,15 @@
         }
       ]
     },
+    "morgins": {
+      "name": "Morgins",
+      "center": [
+        46.2333,
+        6.8167
+      ],
+      "zoom": 13,
+      "shops": []
+    },
     "morillon": {
       "name": "Morillon ",
       "center": [
@@ -2742,6 +2958,15 @@
         }
       ]
     },
+    "nendaz": {
+      "name": "Nendaz",
+      "center": [
+        46.1769,
+        7.3044
+      ],
+      "zoom": 13,
+      "shops": []
+    },
     "notre-dame-du-pre": {
       "name": "Notre-Dame-du-Pré ",
       "center": [
@@ -2819,6 +3044,15 @@
           "website": "https://www.alpy.com/fr/location-ski/parameters/4318?referer=skiquality.com"
         }
       ]
+    },
+    "pas-de-la-casa": {
+      "name": "Pas de la Casa",
+      "center": [
+        42.5435,
+        1.7336
+      ],
+      "zoom": 13,
+      "shops": []
     },
     "peisey-vallandry": {
       "name": "Peisey-Vallandry",
@@ -3070,6 +3304,33 @@
         }
       ]
     },
+    "rougemont": {
+      "name": "Rougemont",
+      "center": [
+        46.4886,
+        7.2004
+      ],
+      "zoom": 13,
+      "shops": []
+    },
+    "saas-fee": {
+      "name": "Saas-Fee",
+      "center": [
+        46.1074,
+        7.9283
+      ],
+      "zoom": 13,
+      "shops": []
+    },
+    "saas-grund": {
+      "name": "Saas-Grund",
+      "center": [
+        46.1267,
+        7.9388
+      ],
+      "zoom": 13,
+      "shops": []
+    },
     "saint-colomban-des-villards": {
       "name": "Saint-Colomban-des-Villards ",
       "center": [
@@ -3232,6 +3493,15 @@
         }
       ]
     },
+    "saint-luc": {
+      "name": "Saint-Luc",
+      "center": [
+        46.2192,
+        7.6267
+      ],
+      "zoom": 13,
+      "shops": []
+    },
     "saint-martin-de-belleville": {
       "name": "Saint-Martin-de-Belleville ",
       "center": [
@@ -3310,6 +3580,15 @@
         }
       ]
     },
+    "samnaun": {
+      "name": "Samnaun",
+      "center": [
+        46.9566,
+        10.3697
+      ],
+      "zoom": 13,
+      "shops": []
+    },
     "samoens": {
       "name": "Samoëns ",
       "center": [
@@ -3383,6 +3662,33 @@
           "website": "https://www.alpy.com/fr/location-ski/parameters/4397?referer=skiquality.com"
         }
       ]
+    },
+    "savognin": {
+      "name": "Savognin",
+      "center": [
+        46.5839,
+        9.5325
+      ],
+      "zoom": 13,
+      "shops": []
+    },
+    "schoenried": {
+      "name": "Schönried",
+      "center": [
+        46.487,
+        7.271
+      ],
+      "zoom": 13,
+      "shops": []
+    },
+    "scuol": {
+      "name": "Scuol",
+      "center": [
+        46.7978,
+        10.3022
+      ],
+      "zoom": 13,
+      "shops": []
     },
     "serre-chevalier": {
       "name": "Serre Chevalier ",
@@ -3564,6 +3870,15 @@
         }
       ]
     },
+    "soldeu": {
+      "name": "Soldeu",
+      "center": [
+        42.5769,
+        1.6678
+      ],
+      "zoom": 13,
+      "shops": []
+    },
     "super-besse": {
       "name": "Super Besse",
       "center": [
@@ -3589,6 +3904,15 @@
           "website": "https://www.alpy.com/fr/location-ski/parameters/1692?referer=skiquality.com"
         }
       ]
+    },
+    "thyon-les-collons": {
+      "name": "Thyon / Les Collons",
+      "center": [
+        46.1667,
+        7.3833
+      ],
+      "zoom": 13,
+      "shops": []
     },
     "tignes": {
       "name": "Tignes",
@@ -4188,6 +4512,24 @@
         }
       ]
     },
+    "verbier": {
+      "name": "Verbier",
+      "center": [
+        46.0959,
+        7.2283
+      ],
+      "zoom": 13,
+      "shops": []
+    },
+    "veysonnaz": {
+      "name": "Veysonnaz",
+      "center": [
+        46.19,
+        7.32
+      ],
+      "zoom": 13,
+      "shops": []
+    },
     "villard-de-lans---correncon": {
       "name": "Villard-de-Lans - Corrençon",
       "center": [
@@ -4229,6 +4571,33 @@
           "website": "https://www.alpy.com/fr/location-ski/parameters/288?referer=skiquality.com"
         }
       ]
+    },
+    "villars-sur-ollon": {
+      "name": "Villars-sur-Ollon",
+      "center": [
+        46.2956,
+        7.0556
+      ],
+      "zoom": 13,
+      "shops": []
+    },
+    "zermatt": {
+      "name": "Zermatt",
+      "center": [
+        46.0207,
+        7.7491
+      ],
+      "zoom": 13,
+      "shops": []
+    },
+    "zweisimmen": {
+      "name": "Zweisimmen",
+      "center": [
+        46.55,
+        7.3987
+      ],
+      "zoom": 13,
+      "shops": []
     }
   }
 }

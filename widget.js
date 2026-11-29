@@ -54,6 +54,9 @@
     return alpyPromise;
   }
 
+  // Pays des magasins Alpy affichés (France, Suisse, Andorre).
+  var COUNTRIES = ['FR', 'CH', 'AD'];
+
   function parseAlpyCSV(text) {
     var lines = text.split('\n');
     var shops = [];
@@ -67,7 +70,7 @@
         else cur += ch;
       }
       cols.push(cur.replace(/^"|"$/g, '').trim());
-      if (cols.length < 20 || cols[6] !== 'fr' || cols[0] !== 'FR') continue;
+      if (cols.length < 20 || cols[6] !== 'fr' || COUNTRIES.indexOf(cols[0]) < 0) continue;
       var id = cols[4];
       if (seen[id]) continue;
       seen[id] = true;
