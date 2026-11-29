@@ -42,7 +42,9 @@ class Base(unittest.TestCase):
             row("1", "10", "Bravo", 45.0, 6.0), row("2", "10", "Alpha Sport", 45.0, 6.01),
             row("3", "20", "Charlie", 45.5, 6.5), row("4", "30", "Delta", 46.0, 7.0),
             row("99", "10", "Nouveau", 45.0, 6.02), row("98", "99", "Ailleurs", 40.0, 1.0),
-            row("97", "10", "Suisse", 45.0, 6.0, country="CH"),
+            row("97", "10", "Italie", 45.0, 6.0, country="IT"),
+            row("95", "40", "Zermatt Sport", 46.02, 7.75, country="CH"),
+            row("94", "50", "Soldeu Ski", 42.58, 1.67, country="AD"),
             row("96", "10", "Anglais", 45.0, 6.0, lang="en"),
         ]
 
@@ -51,7 +53,7 @@ class TestParse(Base):
     def test_filters_and_delimiters(self):
         for d in ("\t", ";"):
             feed = u.parse_feed(feed_text(self.rows, d))
-            self.assertEqual(sorted(s["id"] for s in feed), ["1", "2", "3", "4", "98", "99"])
+            self.assertEqual(sorted(s["id"] for s in feed), ["1", "2", "3", "4", "94", "95", "98", "99"])
 
     def test_missing_column(self):
         with self.assertRaises(u.FeedError):
@@ -79,7 +81,22 @@ class TestRebuild(Base):
         self.assertEqual(report["added"], {"alpha": ["99"]})
         self.assertEqual(new["stations"]["alpha"]["shops"][2]["website"],
                          "https://www.alpy.com/fr/location-ski/parameters/99?referer=skiquality.com")
-        self.assertEqual(report["new_towns"], [["99", "Ville 99", 1]])
+        self.assertEqual(sorted(report["new_towns"]),
+                         [["40", "Ville 40", 1, "CH"], ["50", "Ville 50", 1, "AD"],
+                          ["99", "Ville 99", 1, "FR"]])
+
+    def test_swiss_station_and_suggestions(self):
+        self.data["stations"]["zermatt"] = {"name": "Zermatt", "center": [46.0207, 7.7491],
+                                            "zoom": 13, "shops": []}
+        mapping = {"alpha": ["10"], "beta": ["20"], "gamma": ["30"]}
+        (new, report), _ = self.run_rebuild(mapping=mapping)
+        self.assertIn("zermatt", report["unmapped"])
+        self.assertEqual(report["suggestions"]["zermatt"][0][:3], ["40", "Ville 40", 1])
+        self.assertIn("Ville 40", u.summary(report, 0, 0))
+        mapping["zermatt"] = ["40"]
+        (new, report), _ = self.run_rebuild(mapping=mapping)
+        self.assertEqual([s["id"] for s in new["stations"]["zermatt"]["shops"]], ["95"])
+        self.assertEqual(report["added"]["zermatt"], ["95"])
 
     def test_removes_closed_shop(self):
         rows = [r for r in self.rows if r["id"] != "2"]

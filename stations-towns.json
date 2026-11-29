@@ -8,11 +8,23 @@
   "alpe-dhuez": [
     "131"
   ],
+  "andermatt": [
+    "307"
+  ],
+  "anzere": [
+    "544"
+  ],
   "areches-beaufort": [
     "134"
   ],
   "argentiere": [
     "135"
+  ],
+  "arinsal": [
+    "508"
+  ],
+  "arosa": [
+    "308"
   ],
   "auris-en-oisans": [
     "136"
@@ -32,12 +44,18 @@
   "bessans": [
     "142"
   ],
+  "bettmeralp": [
+    "305"
+  ],
   "briancon": [
     "149"
   ],
   "brides-les-bains": [
     "144",
     "488"
+  ],
+  "canillo": [
+    "502"
   ],
   "cauterets": [
     "145",
@@ -48,6 +66,9 @@
   ],
   "champagny-en-vanoise": [
     "146"
+  ],
+  "champex-lac": [
+    "4022"
   ],
   "chamrousse": [
     "147",
@@ -65,8 +86,21 @@
     "202",
     "489"
   ],
+  "crans-montana": [
+    "312"
+  ],
   "crest-voland-cohennoz": [
     "438"
+  ],
+  "davos-dorf": [
+    "313",
+    "314"
+  ],
+  "el-tarter": [
+    "503"
+  ],
+  "encamp": [
+    "504"
   ],
   "espace-roc-denfer": [
     "556"
@@ -85,11 +119,23 @@
     "187",
     "430"
   ],
+  "grau-roig": [
+    "505"
+  ],
+  "grindelwald": [
+    "327"
+  ],
+  "gstaad": [
+    "324"
+  ],
   "hauteluce-val-joly": [
     "198"
   ],
   "isola2000": [
     "161"
+  ],
+  "klosters": [
+    "329"
   ],
   "la-chapelle-dabondance": [
     "178"
@@ -102,6 +148,9 @@
   ],
   "la-joue-du-loup": [
     "167"
+  ],
+  "la-massana-pal": [
+    "509"
   ],
   "la-mongie": [
     "145",
@@ -131,6 +180,9 @@
   "la-toussuire": [
     "199"
   ],
+  "le-chable": [
+    "600"
+  ],
   "le-corbier": [
     "200"
   ],
@@ -145,6 +197,9 @@
   ],
   "le-mont-dore": [
     "483"
+  ],
+  "lenk-im-simmental": [
+    "331"
   ],
   "les-2-alpes": [
     "191"
@@ -170,6 +225,9 @@
   "les-contamines-montjoie": [
     "471"
   ],
+  "les-diablerets": [
+    "637"
+  ],
   "les-gets": [
     "195"
   ],
@@ -187,6 +245,9 @@
   ],
   "les-saisies": [
     "198"
+  ],
+  "leysin": [
+    "333"
   ],
   "megeve": [
     "152"
@@ -208,6 +269,9 @@
   "montriond": [
     "213"
   ],
+  "morgins": [
+    "337"
+  ],
   "morillon": [
     "474",
     "2805"
@@ -215,12 +279,18 @@
   "morzine": [
     "196"
   ],
+  "nendaz": [
+    "1866"
+  ],
   "notre-dame-du-pre": [],
   "orcieres-merlette": [
     "215"
   ],
   "oz-en-oisans": [
     "132"
+  ],
+  "pas-de-la-casa": [
+    "506"
   ],
   "peisey-vallandry": [
     "216",
@@ -249,6 +319,15 @@
   "risoul": [
     "163"
   ],
+  "rougemont": [
+    "554"
+  ],
+  "saas-fee": [
+    "341"
+  ],
+  "saas-grund": [
+    "572"
+  ],
   "saint-colomban-des-villards": [
     "223"
   ],
@@ -265,6 +344,9 @@
     "710",
     "3699"
   ],
+  "saint-luc": [
+    "1838"
+  ],
   "saint-martin-de-belleville": [
     "228"
   ],
@@ -274,9 +356,21 @@
   "sainte-foy-tarentaise": [
     "492"
   ],
+  "samnaun": [
+    "343"
+  ],
   "samoens": [
     "182",
     "183"
+  ],
+  "savognin": [
+    "344"
+  ],
+  "schoenried": [
+    "345"
+  ],
+  "scuol": [
+    "346"
   ],
   "serre-chevalier": [
     "157",
@@ -293,6 +387,9 @@
   ],
   "sixt-fer-a-cheval": [
     "476"
+  ],
+  "soldeu": [
+    "507"
   ],
   "super-besse": [
     "230"
@@ -338,10 +435,25 @@
   "vaujany": [
     "443"
   ],
+  "verbier": [
+    "350"
+  ],
+  "veysonnaz": [
+    "351"
+  ],
   "villard-de-lans---correncon": [
     "148",
     "163",
     "250",
     "4297"
+  ],
+  "villars-sur-ollon": [
+    "1773"
+  ],
+  "zermatt": [
+    "353"
+  ],
+  "zweisimmen": [
+    "325"
   ]
 }

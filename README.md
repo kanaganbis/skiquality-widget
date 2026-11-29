@@ -17,8 +17,11 @@ Décocher « Simulation » pour appliquer.
 ## Ajouter une station
 1. Dans `shops.json`, ajouter l'entrée de la station (slug identique au CMS) avec `name`, `center`, `zoom` et `"shops": []`.
 2. Dans `stations-towns.json`, ajouter `"slug-de-la-station": ["<town_id Alpy>"]`.
-   Le `town_id` se lit dans le résumé du run (« Villes Alpy pas encore reliées à une station »).
+   Le `town_id` se lit dans le résumé du run : « Villes Alpy pas encore reliées à une station »
+   et « Suggestions pour stations-towns.json » (villes ayant un magasin à moins de 15 km de la station).
 3. Lancer la mise à jour.
+
+Pays pris en compte : France, Suisse et Andorre (`COUNTRIES` dans `scripts/update_shops.py` et `widget.js`).
 
 ## Garde-fous
 - Le fichier n'est pas modifié si le nombre total de magasins chute de plus de 20 %.
