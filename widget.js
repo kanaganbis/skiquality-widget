@@ -231,7 +231,7 @@
         (shop.phone ? infoLine('phone', '<a href="tel:' + escapeAttr(phoneClean) + '">' + escapeHtml(shop.phone) + '</a>') : '') +
         (shop.hours ? infoLine('clock', escapeHtml(shop.hours)) : '') +
         '<div class="sq-shop-actions">' +
-          (shop.website ? '<a class="sq-btn sq-btn-primary" href="' + escapeAttr(shop.website) + '" target="_blank" rel="noopener">Voir les offres</a>' : '') +
+          (shop.website ? '<a class="sq-btn sq-btn-primary" href="' + escapeAttr(shop.website) + '" target="_blank" rel="sponsored noopener">Voir les offres</a>' : '') +
           '<a class="sq-btn" href="https://www.google.com/maps/dir/?api=1&destination=' + shop.lat + ',' + shop.lng + '" target="_blank" rel="noopener">Itin&eacute;raire</a>' +
         '</div>' +
       '</article>';

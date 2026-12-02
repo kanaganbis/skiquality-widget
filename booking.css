@@ -1,0 +1,201 @@
+/* SkiQuality - Widget de réservation de location de ski (Alpy.com)
+ * Trois formats (bandeau, carre, vertical). La mise en page suit la largeur
+ * du widget lui-même (container queries), pas celle de l'écran : il s'adapte
+ * aussi bien à une colonne étroite qu'à un téléphone.
+ */
+.sq-booking {
+  --sq-bk-accent: #00a69f;      /* émeraude SkiQuality */
+  --sq-bk-accent-text: #00756f; /* émeraude foncé, lisible sur blanc */
+  --sq-bk-accent-soft: #dfefea;
+  --sq-bk-cta: #ff3c00;         /* rouge SkiQuality */
+  --sq-bk-cta-hover: #e03500;
+  --sq-bk-text: #161a1e;
+  --sq-bk-muted: #444;
+  --sq-bk-border: #889d9a;
+  --sq-bk-error: #b3261e;
+  --sq-bk-radius: 16px;
+  --sq-bk-field-radius: 12px;
+  container-type: inline-size;
+  display: block;
+  width: 100%;
+  font-family: Poppins, sans-serif;
+  color: var(--sq-bk-text);
+  line-height: 1.4;
+  text-align: left;
+}
+.sq-booking *, .sq-booking *::before, .sq-booking *::after { box-sizing: border-box; }
+
+.sq-bk-card {
+  background: #fff;
+  border-radius: var(--sq-bk-radius);
+  box-shadow: 0 8px 28px rgba(22, 26, 30, 0.08);
+  overflow: visible;
+}
+
+/* ---------- En-tête ---------- */
+.sq-bk-head { padding: 22px 22px 0; display: flex; flex-direction: column; gap: 4px; }
+.sq-bk-title {
+  margin: 0;
+  font-family: Playfairdisplay, "Playfair Display", serif;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 1.2;
+  color: var(--sq-bk-text);
+}
+.sq-bk-sub { margin: 0; font-size: 14px; color: var(--sq-bk-muted); }
+.sq-bk-sub strong { color: #c42e00; font-weight: 600; }
+.sq-bk-eyebrow {
+  font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--sq-bk-accent-text);
+}
+
+.sq-bk--vertical .sq-bk-head {
+  background: var(--sq-bk-accent-soft);
+  padding: 20px 20px 16px;
+  border-radius: var(--sq-bk-radius) var(--sq-bk-radius) 0 0;
+}
+
+/* ---------- Champs ---------- */
+.sq-bk-body { padding: 16px 22px 20px; display: flex; flex-direction: column; gap: 10px; }
+.sq-bk-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; align-items: stretch; }
+.sq-bk-field--station, .sq-bk-people-wrap, .sq-bk-cta { grid-column: 1 / -1; }
+
+.sq-bk-field {
+  display: flex; flex-direction: column; justify-content: center; gap: 2px;
+  min-height: 60px; margin: 0;
+  padding: 8px 14px;
+  border: 1.5px solid var(--sq-bk-border);
+  border-radius: var(--sq-bk-field-radius);
+  background: #fff;
+  cursor: pointer;
+  transition: border-color .15s, box-shadow .15s;
+}
+.sq-bk-field:focus-within, .sq-bk-field:hover { border-color: var(--sq-bk-accent); }
+.sq-bk-field:focus-within { box-shadow: 0 0 0 3px rgba(0, 166, 159, .2); }
+.sq-bk-label {
+  display: flex; align-items: center; gap: 6px;
+  font-size: 11px; font-weight: 500; letter-spacing: .06em; text-transform: uppercase;
+  color: var(--sq-bk-muted);
+}
+.sq-bk-field--station .sq-bk-label { color: var(--sq-bk-accent-text); }
+.sq-bk-icon { display: inline-flex; flex: none; }
+.sq-bk-icon svg { width: 14px; height: 14px; }
+
+.sq-bk-input {
+  width: 100%; min-width: 0; margin: 0; padding: 0;
+  border: 0; outline: none; background: transparent;
+  font: 500 16px Poppins, sans-serif; color: var(--sq-bk-text);
+  -webkit-appearance: none; appearance: none;
+}
+select.sq-bk-input {
+  padding-right: 20px; cursor: pointer;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2300756f' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right center;
+}
+input[type="date"].sq-bk-input { min-height: 24px; }
+input[type="date"].sq-bk-input::-webkit-calendar-picker-indicator { cursor: pointer; opacity: .7; }
+
+/* ---------- Skieurs ---------- */
+.sq-bk-people-wrap { position: relative; }
+.sq-bk-summary { display: none; width: 100%; text-align: left; font: inherit; color: inherit; }
+.sq-bk-summary-text { font-size: 16px; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.sq-bk-people { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.sq-bk-row {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  min-height: 52px; padding: 6px 8px 6px 14px;
+  border: 1.5px solid var(--sq-bk-border); border-radius: var(--sq-bk-field-radius);
+}
+.sq-bk-row-label { font-size: 14px; font-weight: 500; }
+.sq-bk-hint { font-weight: 400; color: #555; white-space: nowrap; }
+.sq-bk-stepper { display: flex; align-items: center; gap: 6px; flex: none; }
+.sq-bk-count { min-width: 18px; text-align: center; font-weight: 600; }
+.sq-bk-step {
+  width: 36px; height: 36px; padding: 0; border-radius: 50%;
+  display: inline-flex; align-items: center; justify-content: center;
+  font: 600 18px/1 Poppins, sans-serif; cursor: pointer;
+  border: 1.5px solid var(--sq-bk-accent); background: #fff; color: var(--sq-bk-accent-text);
+}
+.sq-bk-step--plus { background: var(--sq-bk-accent); color: #fff; }
+.sq-bk-step:disabled { opacity: .35; cursor: default; }
+.sq-bk-step:focus-visible, .sq-bk-cta:focus-visible, .sq-bk-done:focus-visible, .sq-bk-summary:focus-visible {
+  outline: 3px solid #2d62ff; outline-offset: 2px;
+}
+
+.sq-bk-ages { grid-column: 1 / -1; }
+.sq-bk-ages:empty { display: none; }
+.sq-bk-ages-label { margin: 0 0 6px; font-size: 13px; color: var(--sq-bk-muted); }
+.sq-bk-ages-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+.sq-bk-age {
+  min-height: 44px; padding: 0 28px 0 12px; font-size: 15px;
+  border: 1.5px solid var(--sq-bk-border); border-radius: 10px;
+  background-position: right 10px center;
+}
+.sq-bk-done {
+  display: none; grid-column: 1 / -1; justify-self: end;
+  border: 0; border-radius: 10px; padding: 10px 18px; cursor: pointer;
+  background: var(--sq-bk-accent-text); color: #fff; font: 600 14px Poppins, sans-serif;
+}
+
+/* ---------- Bouton ---------- */
+.sq-bk-cta, .sq-bk-cta:visited {
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 56px; padding: 0 28px;
+  border-radius: var(--sq-bk-field-radius);
+  background: var(--sq-bk-cta); color: #fff;
+  font: 600 19px Poppins, sans-serif; text-decoration: none; white-space: nowrap;
+  transition: background .15s, transform .15s;
+}
+.sq-bk-cta:hover { background: var(--sq-bk-cta-hover); color: #fff; transform: translateY(-1px); }
+.sq-bk-icon--cta svg { width: 18px; height: 18px; stroke-width: 2.4; }
+
+.sq-bk-error { margin: 0; font-size: 14px; font-weight: 500; color: var(--sq-bk-error); }
+.sq-bk-error:empty { display: none; }
+
+.sq-bk-perks { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: #333; }
+.sq-bk-perks li { display: flex; align-items: center; gap: 8px; }
+.sq-bk-icon--check { color: var(--sq-bk-accent); }
+.sq-bk-icon--check svg { width: 16px; height: 16px; stroke-width: 2.4; }
+
+/* ---------- Format vertical : un champ par ligne ---------- */
+.sq-bk--vertical .sq-bk-fields,
+.sq-bk--vertical .sq-bk-people { grid-template-columns: minmax(0, 1fr); }
+.sq-bk--vertical .sq-bk-body { padding: 16px 20px 20px; }
+
+/* ---------- Bandeau large : tout sur une ligne ---------- */
+@container (min-width: 880px) {
+  .sq-bk--bandeau .sq-bk-head {
+    flex-direction: row; align-items: baseline; justify-content: space-between; gap: 16px;
+    padding: 22px 26px 0;
+  }
+  .sq-bk--bandeau .sq-bk-title { font-size: 26px; }
+  .sq-bk--bandeau .sq-bk-body { padding: 16px 26px 22px; }
+  .sq-bk--bandeau .sq-bk-fields { grid-template-columns: 2fr 1fr 1fr 1.4fr auto; }
+  .sq-bk--bandeau .sq-bk-fields > * { grid-column: auto; }
+  .sq-bk--bandeau .sq-bk-summary { display: flex; height: 100%; }
+  .sq-bk--bandeau .sq-bk-people {
+    display: none;
+    position: absolute; z-index: 30; top: calc(100% + 8px); right: 0;
+    width: 360px; padding: 16px;
+    grid-template-columns: minmax(0, 1fr);
+    background: #fff; border-radius: var(--sq-bk-radius);
+    box-shadow: 0 12px 36px rgba(22, 26, 30, .18);
+  }
+  .sq-bk--bandeau.sq-bk-open .sq-bk-people { display: grid; }
+  .sq-bk--bandeau .sq-bk-done { display: inline-block; }
+  .sq-bk--bandeau .sq-bk-ages-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sq-bk--bandeau .sq-bk-cta { height: 100%; }
+}
+
+/* ---------- Étroit (téléphone, colonne) ---------- */
+@container (max-width: 420px) {
+  .sq-bk-head { padding: 18px 16px 0; }
+  .sq-bk-body { padding: 14px 16px 16px; }
+  .sq-bk-title { font-size: 22px; }
+  .sq-bk-people { grid-template-columns: minmax(0, 1fr); }
+  .sq-bk-step { width: 44px; height: 44px; font-size: 20px; }
+  .sq-bk-field { padding: 8px 12px; }
+  .sq-bk-input { font-size: 15px; }
+}
+@container (max-width: 260px) {
+  .sq-bk-fields { grid-template-columns: minmax(0, 1fr); }
+}

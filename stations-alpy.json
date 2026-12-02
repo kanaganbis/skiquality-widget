@@ -1,0 +1,570 @@
+{
+ "_doc": "Stations proposées par le widget de réservation Alpy (sq-booking). Clé = slug CMS. alpy = chemin après https://www.alpy.com/fr/location-ski/",
+ "massifs": [
+  "Alpes du Nord",
+  "Alpes du Sud",
+  "Pyrénées",
+  "Massif Central",
+  "Jura",
+  "Vosges",
+  "Alpes suisses",
+  "Andorre"
+ ],
+ "stations": {
+  "aillon-margeriaz": {
+   "name": "Aillon-Margeriaz",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/aillons-margeriaz"
+  },
+  "albiez-montrond": {
+   "name": "Albiez Montrond",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/albiez-montrond"
+  },
+  "alpe-dhuez": {
+   "name": "Alpe d'Huez",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/alpe-dhuez"
+  },
+  "argentiere": {
+   "name": "Argentière",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/argentiere"
+  },
+  "auris-en-oisans": {
+   "name": "Auris-en-Oisans",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/auris-en-oisans"
+  },
+  "aussois": {
+   "name": "Aussois",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/aussois"
+  },
+  "avoriaz": {
+   "name": "Avoriaz",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/avoriaz"
+  },
+  "bernex": {
+   "name": "Bernex",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/bernex"
+  },
+  "bessans": {
+   "name": "Bessans",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/bessans"
+  },
+  "brides-les-bains": {
+   "name": "Brides-les-Bains",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/brides-les-bains"
+  },
+  "chamonix-mont-blanc": {
+   "name": "Chamonix Mont-Blanc",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/chamonix"
+  },
+  "champagny-en-vanoise": {
+   "name": "Champagny-en-Vanoise",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/champagny-en-vanoise"
+  },
+  "chamrousse": {
+   "name": "Chamrousse",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/chamrousse"
+  },
+  "chatel": {
+   "name": "Châtel",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/chatel"
+  },
+  "combloux": {
+   "name": "Combloux",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/combloux"
+  },
+  "courchevel": {
+   "name": "Courchevel",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/courchevel-1850"
+  },
+  "crest-voland-cohennoz": {
+   "name": "Crest-Voland Cohennoz",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/crest-voland"
+  },
+  "flaine": {
+   "name": "Flaine",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/flaine"
+  },
+  "hauteluce-val-joly": {
+   "name": "Hauteluce Val Joly",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/hauteluce"
+  },
+  "la-chapelle-dabondance": {
+   "name": "La Chapelle-d'Abondance",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/la-chapelle-dabondance"
+  },
+  "la-clusaz": {
+   "name": "La Clusaz",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/la-clusaz"
+  },
+  "la-norma": {
+   "name": "La Norma",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/la-norma"
+  },
+  "la-plagne": {
+   "name": "La Plagne",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/la-plagne-centre-aime"
+  },
+  "la-rosiere": {
+   "name": "La Rosière",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/la-rosiere"
+  },
+  "la-tania": {
+   "name": "La Tania",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/la-tania"
+  },
+  "la-toussuire": {
+   "name": "La Toussuire",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/la-toussuire"
+  },
+  "le-corbier": {
+   "name": "Le Corbier",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/le-corbier"
+  },
+  "le-grand-bornand": {
+   "name": "Le Grand-Bornand",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/le-grand-bornand"
+  },
+  "le-granier-le-desert": {
+   "name": "Le Granier & Le Désert",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/granier"
+  },
+  "les-2-alpes": {
+   "name": "Les 2 Alpes",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/les-deux-alpes"
+  },
+  "les-7-laux": {
+   "name": "Les 7 Laux",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/prapoutel-les-7-laux"
+  },
+  "les-arcs": {
+   "name": "Les Arcs",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/arc-1800"
+  },
+  "les-carroz": {
+   "name": "Les Carroz d'Aràches",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/les-carroz-daraches"
+  },
+  "les-contamines-montjoie": {
+   "name": "Les Contamines Montjoie",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/les-contamines-montjoie"
+  },
+  "les-gets": {
+   "name": "Les Gets",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/les-gets"
+  },
+  "les-houches": {
+   "name": "Les Houches",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/les-houches"
+  },
+  "les-menuires": {
+   "name": "Les Menuires",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/les-menuires"
+  },
+  "les-saisies": {
+   "name": "Les Saisies",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/les-saisies"
+  },
+  "megeve": {
+   "name": "Megève",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/megeve"
+  },
+  "meribel": {
+   "name": "Méribel",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/meribel"
+  },
+  "montchavin---la-plagne": {
+   "name": "Montchavin-La-Plagne",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/la-plagne-montchavin"
+  },
+  "montriond": {
+   "name": "Montriond",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/montriond"
+  },
+  "morillon": {
+   "name": "Morillon",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/les-esserts"
+  },
+  "morzine": {
+   "name": "Morzine",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/morzine"
+  },
+  "oz-en-oisans": {
+   "name": "Oz-en-Oisans",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/oz-en-oisans"
+  },
+  "peisey-vallandry": {
+   "name": "Peisey-Vallandry",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/peisey-vallandry"
+  },
+  "pralognan-la-vanoise": {
+   "name": "Pralognan-la-Vanoise",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/pralognan-la-vanoise"
+  },
+  "praz-de-lys-sommand": {
+   "name": "Praz de Lys Sommand",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/le-praz-de-lys"
+  },
+  "praz-sur-arly": {
+   "name": "Praz-sur-Arly",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/praz-sur-arly"
+  },
+  "saint-colomban-des-villards": {
+   "name": "Saint-Colomban-des-Villards",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/saint-colomban-des-villards"
+  },
+  "saint-francois-longchamp": {
+   "name": "Saint-François-Longchamp",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/saint-francois-longchamp"
+  },
+  "saint-gervais-mont-blanc": {
+   "name": "Saint-Gervais Mont-Blanc",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/saint-gervais-les-bains"
+  },
+  "saint-jean-darves": {
+   "name": "Saint-Jean-d'Arves",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/saint-jean-darves"
+  },
+  "saint-martin-de-belleville": {
+   "name": "Saint-Martin-de-Belleville",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/saint-martin-de-belleville"
+  },
+  "saint-sorlin-darves": {
+   "name": "Saint-Sorlin-d'Arves",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/saint-sorlin-darves"
+  },
+  "sainte-foy-tarentaise": {
+   "name": "Sainte-Foy-Tarentaise",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/sainte-foy-tarentaise"
+  },
+  "samoens": {
+   "name": "Samoëns",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/samoens"
+  },
+  "sixt-fer-a-cheval": {
+   "name": "Sixt-Fer-à-Cheval",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/sixt-fer-a-cheval"
+  },
+  "tignes": {
+   "name": "Tignes",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/tignes-le-lac"
+  },
+  "val-cenis": {
+   "name": "Val Cenis",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/val-cenis"
+  },
+  "val-disere": {
+   "name": "Val d'Isère",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/val-disere"
+  },
+  "val-thorens": {
+   "name": "Val Thorens",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/val-thorens"
+  },
+  "valfrejus": {
+   "name": "Valfréjus",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/valfrejus"
+  },
+  "valmeinier": {
+   "name": "Valmeinier",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/valmeinier"
+  },
+  "valmorel": {
+   "name": "Valmorel",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/valmorel"
+  },
+  "vaujany": {
+   "name": "Vaujany",
+   "massif": "Alpes du Nord",
+   "alpy": "france/rhone-alpes/vaujany"
+  },
+  "auron": {
+   "name": "Auron",
+   "massif": "Alpes du Sud",
+   "alpy": "france/provence-alpes-cote-dazur/auron"
+  },
+  "briancon": {
+   "name": "Briançon",
+   "massif": "Alpes du Sud",
+   "alpy": "france/provence-alpes-cote-dazur/serre-chevalier-1200-briancon"
+  },
+  "isola2000": {
+   "name": "Isola 2000",
+   "massif": "Alpes du Sud",
+   "alpy": "france/provence-alpes-cote-dazur/isola-2000"
+  },
+  "la-foux-d-allos": {
+   "name": "La Foux d'Allos",
+   "massif": "Alpes du Sud",
+   "alpy": "france/provence-alpes-cote-dazur/la-foux-dallos"
+  },
+  "la-joue-du-loup": {
+   "name": "La Joue du Loup",
+   "massif": "Alpes du Sud",
+   "alpy": "france/provence-alpes-cote-dazur/la-juoue-du-loup"
+  },
+  "les-orres": {
+   "name": "Les Orres",
+   "massif": "Alpes du Sud",
+   "alpy": "france/provence-alpes-cote-dazur/les-orres"
+  },
+  "montgenevre": {
+   "name": "Montgenèvre",
+   "massif": "Alpes du Sud",
+   "alpy": "france/provence-alpes-cote-dazur/montgenevre"
+  },
+  "orcieres-merlette": {
+   "name": "Orcières Merlette",
+   "massif": "Alpes du Sud",
+   "alpy": "france/provence-alpes-cote-dazur/orcieres-merlette"
+  },
+  "pra-loup": {
+   "name": "Pra Loup",
+   "massif": "Alpes du Sud",
+   "alpy": "france/provence-alpes-cote-dazur/pra-loup"
+  },
+  "risoul": {
+   "name": "Risoul",
+   "massif": "Alpes du Sud",
+   "alpy": "france/provence-alpes-cote-dazur/risoul-1850"
+  },
+  "serre-chevalier": {
+   "name": "Serre Chevalier",
+   "massif": "Alpes du Sud",
+   "alpy": "france/provence-alpes-cote-dazur/st-chaffrey"
+  },
+  "super-devoluy": {
+   "name": "Super Dévoluy",
+   "massif": "Alpes du Sud",
+   "alpy": "france/provence-alpes-cote-dazur/superdevoluy"
+  },
+  "valberg": {
+   "name": "Valberg",
+   "massif": "Alpes du Sud",
+   "alpy": "france/provence-alpes-cote-dazur/valberg"
+  },
+  "vars": {
+   "name": "Vars",
+   "massif": "Alpes du Sud",
+   "alpy": "france/provence-alpes-cote-dazur/vars"
+  },
+  "cauterets": {
+   "name": "Cauterets",
+   "massif": "Pyrénées",
+   "alpy": "france/midi-pyrenees/cauterets"
+  },
+  "font-romeu": {
+   "name": "Font Romeu",
+   "massif": "Pyrénées",
+   "alpy": "france/languedoc-roussillon/font-romeu-odeillo-via"
+  },
+  "gourette": {
+   "name": "Gourette",
+   "massif": "Pyrénées",
+   "alpy": "france/aquitanien/gourette"
+  },
+  "la-mongie": {
+   "name": "La Mongie",
+   "massif": "Pyrénées",
+   "alpy": "france/midi-pyrenees/la-mongie"
+  },
+  "les-angles": {
+   "name": "Les Angles",
+   "massif": "Pyrénées",
+   "alpy": "france/languedoc-roussillon/les-angles"
+  },
+  "piau-engaly": {
+   "name": "Piau-Engaly",
+   "massif": "Pyrénées",
+   "alpy": "france/midi-pyrenees/piau-engally"
+  },
+  "saint-lary-soulan": {
+   "name": "Saint-Lary-Soulan",
+   "massif": "Pyrénées",
+   "alpy": "france/midi-pyrenees/le-pla-dadet-saint-lary"
+  },
+  "le-lioran": {
+   "name": "Le Lioran",
+   "massif": "Massif Central",
+   "alpy": "france/auvergne/super-lioran"
+  },
+  "le-mont-dore": {
+   "name": "Le Mont-Dore",
+   "massif": "Massif Central",
+   "alpy": "france/auvergne/le-mont-dore"
+  },
+  "super-besse": {
+   "name": "Super Besse",
+   "massif": "Massif Central",
+   "alpy": "france/auvergne/super-besse"
+  },
+  "les-rousses": {
+   "name": "Les Rousses",
+   "massif": "Jura",
+   "alpy": "france/franche-comte/les-rousses"
+  },
+  "metabief": {
+   "name": "Métabief",
+   "massif": "Jura",
+   "alpy": "france/franche-comte/metabief"
+  },
+  "andermatt": {
+   "name": "Andermatt",
+   "massif": "Alpes suisses",
+   "alpy": "suisse/uri/andermatt"
+  },
+  "arosa": {
+   "name": "Arosa",
+   "massif": "Alpes suisses",
+   "alpy": "suisse/graubuenden/arosa"
+  },
+  "champery": {
+   "name": "Champéry",
+   "massif": "Alpes suisses",
+   "alpy": "suisse/wallis/champery"
+  },
+  "crans-montana": {
+   "name": "Crans-Montana",
+   "massif": "Alpes suisses",
+   "alpy": "suisse/wallis/crans-montana"
+  },
+  "davos-dorf": {
+   "name": "Davos Dorf",
+   "massif": "Alpes suisses",
+   "alpy": "suisse/graubuenden/davos-dorf"
+  },
+  "grimentz-zinal": {
+   "name": "Grimentz-Zinal",
+   "massif": "Alpes suisses",
+   "alpy": "suisse/wallis/grimentz"
+  },
+  "grindelwald": {
+   "name": "Grindelwald",
+   "massif": "Alpes suisses",
+   "alpy": "suisse/bern/grindelwald"
+  },
+  "gstaad": {
+   "name": "Gstaad",
+   "massif": "Alpes suisses",
+   "alpy": "suisse/bern/gstaad"
+  },
+  "klosters": {
+   "name": "Klosters",
+   "massif": "Alpes suisses",
+   "alpy": "suisse/graubuenden/klosters"
+  },
+  "lenk-im-simmental": {
+   "name": "Lenk im Simmental",
+   "massif": "Alpes suisses",
+   "alpy": "suisse/bern/lenk"
+  },
+  "les-diablerets": {
+   "name": "Les Diablerets",
+   "massif": "Alpes suisses",
+   "alpy": "suisse/waadt/les-diablerets"
+  },
+  "leysin": {
+   "name": "Leysin",
+   "massif": "Alpes suisses",
+   "alpy": "suisse/waadt/leysin"
+  },
+  "morgins": {
+   "name": "Morgins",
+   "massif": "Alpes suisses",
+   "alpy": "suisse/wallis/morgins"
+  },
+  "nendaz": {
+   "name": "Nendaz",
+   "massif": "Alpes suisses",
+   "alpy": "suisse/wallis/nendaz"
+  },
+  "saas-fee": {
+   "name": "Saas-Fee",
+   "massif": "Alpes suisses",
+   "alpy": "suisse/wallis/saas-fee"
+  },
+  "verbier": {
+   "name": "Verbier",
+   "massif": "Alpes suisses",
+   "alpy": "suisse/wallis/verbier"
+  },
+  "veysonnaz": {
+   "name": "Veysonnaz",
+   "massif": "Alpes suisses",
+   "alpy": "suisse/wallis/veysonnaz"
+  },
+  "villars-sur-ollon": {
+   "name": "Villars-sur-Ollon",
+   "massif": "Alpes suisses",
+   "alpy": "suisse/waadt/villars-sur-ollon"
+  },
+  "zermatt": {
+   "name": "Zermatt",
+   "massif": "Alpes suisses",
+   "alpy": "suisse/wallis/zermatt"
+  }
+ }
+}
