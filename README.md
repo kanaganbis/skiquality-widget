@@ -63,10 +63,22 @@ Sur le modèle Station, ajouter la station (champs CMS insérés dans l'Embed) :
 La station est alors présélectionnée, même si elle n'est pas encore dans `stations-alpy.json`.
 
 Le widget prend la largeur de son conteneur et s'adapte à cette largeur
-(bandeau sur une ligne à partir de 880 px, un champ par ligne sur téléphone).
+(bandeau sur une ligne à partir de 900 px, un champ par ligne sur téléphone).
 
-### Ajouter une station à la liste
-Dans `stations-alpy.json`, ajouter
+### Nouvelles stations : automatique
+Sur skiquality.com, le widget lit le sitemap du site (la liste des pages publiées) :
+- il ne montre que les stations dont la fiche est **publiée** (une fiche en brouillon
+  ou programmée reste cachée jusqu'à sa publication) ;
+- une fiche publiée absente de `stations-alpy.json` est lue une fois : nom et massif
+  dans le titre de la page (« Nom : Station de ski Massif | SkiQuality »), lien dans
+  le champ « Lien affilié ALPY ». Le navigateur du visiteur garde le résultat 12 h.
+  Sans lien Alpy, la station n'apparaît pas.
+
+Rien à faire donc à la publication d'une fiche. Ajouter la station dans
+`stations-alpy.json` reste utile (un peu plus rapide), ainsi que mettre dans
+`sansAlpy` les fiches publiées sans lien Alpy, pour qu'elles ne soient pas lues :
 `"slug-cms": {"name": "Nom", "massif": "Alpes du Nord", "alpy": "france/rhone-alpes/xxx"}`,
 puis vider le cache jsDelivr :
 `https://purge.jsdelivr.net/gh/kanaganbis/skiquality-widget@main/stations-alpy.json`.
+
+Hors de skiquality.com (page de démo), sans sitemap, toute la liste du fichier s'affiche.
