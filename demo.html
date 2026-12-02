@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Démo widget de réservation SkiQuality</title>
+<link rel="stylesheet" href="booking.css">
+<style>
+  body { margin: 0; padding: 32px 16px; background: #edf9f8; font-family: Poppins, sans-serif; }
+  .demo { max-width: 1160px; margin: 0 auto 48px; }
+  .demo h2 { font-size: 14px; text-transform: uppercase; letter-spacing: .08em; color: #444; }
+  .row { display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start; }
+  .carre { flex: 0 1 440px; }
+  .vertical { flex: 0 1 300px; }
+</style>
+</head>
+<body>
+  <!-- Page de démonstration : chaque format tel qu'il s'intègre dans Webflow. -->
+  <section class="demo">
+    <h2>Bandeau (page Location de ski)</h2>
+    <div class="sq-booking" data-format="bandeau"></div>
+  </section>
+  <section class="demo row">
+    <div class="carre">
+      <h2>Carré (page station, station présélectionnée)</h2>
+      <div class="sq-booking" data-format="carre" data-station="avoriaz"></div>
+    </div>
+    <div class="vertical">
+      <h2>Vertical (colonne d'article)</h2>
+      <div class="sq-booking" data-format="vertical"></div>
+    </div>
+  </section>
+  <section class="demo">
+    <h2>Station absente de la liste, lien Alpy passé par le CMS</h2>
+    <div class="carre" style="max-width:440px">
+      <div class="sq-booking" data-format="carre" data-station="zweisimmen" data-name="Zweisimmen" data-alpy="https://www.alpy.com/fr/location-ski/suisse/bern/zweisimmen?referer=skiquality.com"></div>
+    </div>
+  </section>
+  <script src="booking.js" defer></script>
+</body>
+</html>

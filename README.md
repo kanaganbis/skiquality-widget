@@ -1,6 +1,8 @@
 # skiquality-widget
 
-Carte et liste des magasins de location de ski Alpy affichées sur les pages stations de SkiQuality.
+Deux widgets Alpy pour SkiQuality :
+- la **carte et la liste des magasins** de location de ski (pages stations) ;
+- le **widget de réservation** (station, dates, skieurs, bouton « Voir les offres »), en 3 formats.
 
 - `widget.js` / `widget.css` : le widget (Leaflet), chargé depuis jsDelivr.
 - `shops.json` : magasins par station (clé = slug de la station dans le CMS Webflow).
@@ -27,3 +29,44 @@ Pays pris en compte : France, Suisse et Andorre (`COUNTRIES` dans `scripts/updat
 - Le fichier n'est pas modifié si le nombre total de magasins chute de plus de 20 %.
 - Si le flux ne renvoie plus aucun magasin pour une station, son ancienne liste est conservée.
 - Les liens gardent `?referer=skiquality.com`.
+
+## Widget de réservation (booking.js)
+
+Un formulaire aux couleurs SkiQuality qui ouvre Alpy.com déjà rempli (station, dates,
+âges des skieurs) dans un nouvel onglet, avec `?referer=skiquality.com` et
+`rel="sponsored noopener"`. Aperçu : `demo.html`.
+
+- `booking.js` / `booking.css` : le widget, chargé depuis jsDelivr.
+- `stations-alpy.json` : les stations proposées dans la liste (clé = slug CMS,
+  `alpy` = chemin après `https://www.alpy.com/fr/location-ski/`). Construit le
+  2 déc. 2026 à partir des liens Alpy des pages stations publiées.
+
+### Le code à coller dans Webflow (élément Embed)
+
+Une seule fois par page (dans les réglages de la page ou le premier Embed) :
+
+```html
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/kanaganbis/skiquality-widget@main/booking.css">
+<script src="https://cdn.jsdelivr.net/gh/kanaganbis/skiquality-widget@main/booking.js" defer></script>
+```
+
+Puis, à l'endroit voulu, un des trois formats :
+
+```html
+<div class="sq-booking" data-format="bandeau"></div>   <!-- en longueur -->
+<div class="sq-booking" data-format="carre"></div>     <!-- carré -->
+<div class="sq-booking" data-format="vertical"></div>  <!-- colonne -->
+```
+
+Sur le modèle Station, ajouter la station (champs CMS insérés dans l'Embed) :
+`data-station="{Slug}" data-name="{Nom}" data-alpy="{Lien affilié ALPY}"`.
+La station est alors présélectionnée, même si elle n'est pas encore dans `stations-alpy.json`.
+
+Le widget prend la largeur de son conteneur et s'adapte à cette largeur
+(bandeau sur une ligne à partir de 880 px, un champ par ligne sur téléphone).
+
+### Ajouter une station à la liste
+Dans `stations-alpy.json`, ajouter
+`"slug-cms": {"name": "Nom", "massif": "Alpes du Nord", "alpy": "france/rhone-alpes/xxx"}`,
+puis vider le cache jsDelivr :
+`https://purge.jsdelivr.net/gh/kanaganbis/skiquality-widget@main/stations-alpy.json`.
