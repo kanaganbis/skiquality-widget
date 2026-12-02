@@ -63,7 +63,7 @@ Sur le modèle Station, ajouter la station (champs CMS insérés dans l'Embed) :
 La station est alors présélectionnée, même si elle n'est pas encore dans `stations-alpy.json`.
 
 Le widget prend la largeur de son conteneur et s'adapte à cette largeur
-(bandeau sur une ligne à partir de 880 px, un champ par ligne sur téléphone).
+(bandeau sur une ligne à partir de 900 px, un champ par ligne sur téléphone).
 
 ### Ajouter une station à la liste
 Dans `stations-alpy.json`, ajouter

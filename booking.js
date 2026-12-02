@@ -167,7 +167,7 @@
 
     /* Station */
     var select = el('select', { id: id + '-station', 'class': 'sq-bk-input', required: 'required' });
-    select.appendChild(el('option', { value: '', text: 'Choisissez votre station' }));
+    select.appendChild(el('option', { value: '', text: 'Choisir une station' }));
     var groups = {};
     var massifs = (data.massifs || []).slice();
     Object.keys(stations).forEach(function (k) {
