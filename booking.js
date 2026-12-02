@@ -14,6 +14,9 @@
  *   data-title    titre affiché à la place du titre par défaut
  *   data-src      autre adresse pour stations-alpy.json
  *
+ * Sur skiquality.com, seules les stations dont la fiche est publiée sont
+ * proposées, y compris les nouvelles (voir « Liste des stations » plus bas).
+ *
  * Le bouton est un vrai lien (rel="sponsored noopener", nouvel onglet) vers
  * la page Alpy de la station, avec dates, personnes et ?referer=skiquality.com.
  */
@@ -31,9 +34,93 @@
   var BASE_URL = script && script.src ? script.src.replace(/[^\/]*$/, '') : '';
   var stationsPromise = null;
 
+  /* ---------- Liste des stations ----------
+   * stations-alpy.json donne le nom, le massif et le lien Alpy des stations
+   * connues. Sur skiquality.com, le widget lit aussi le sitemap du site (la
+   * liste publique des pages publiées) :
+   *  - il ne montre que les stations dont la fiche est publiée ;
+   *  - une fiche publiée absente du fichier est lue une fois (titre de la page
+   *    et lien Alpy de la fiche), puis gardée 12 h dans le navigateur.
+   * Sans sitemap (autre site, page de test), tout le fichier est affiché.
+   */
+  var SITEMAP = '/sitemap.xml';
+  var CACHE_KEY = 'sq-bk-fiches-v1';
+  var CACHE_TTL = 12 * 3600 * 1000;
+  var MAX_PAGES = 20; // fiches lues au plus par visite
+
+  function getText(url) {
+    return fetch(url, { credentials: 'same-origin' }).then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status + ' ' + url);
+      return r.text();
+    });
+  }
+
+  // Slugs des fiches stations publiées, ou null si le sitemap est indisponible.
+  function publishedSlugs() {
+    return getText(SITEMAP).then(function (xml) {
+      var slugs = [];
+      var re = /<loc>[^<]*\/stations\/([a-z0-9\-]+)\/?<\/loc>/g;
+      var m;
+      while ((m = re.exec(xml))) if (slugs.indexOf(m[1]) < 0) slugs.push(m[1]);
+      return slugs.length ? slugs : null;
+    }).catch(function () { return null; });
+  }
+
+  // Nom, massif et lien Alpy lus sur une fiche station publiée.
+  // Le titre suit le modèle « Nom : Station de ski Massif | SkiQuality ».
+  function readStationPage(slug) {
+    return getText('/stations/' + slug).then(function (html) {
+      var doc = new DOMParser().parseFromString(html, 'text/html');
+      var link = doc.querySelector('a[href*="alpy.com/fr/location-ski/"], a[href*="alpinresorts.com/fr/location-ski/"]');
+      var path = link ? alpyPath(link.getAttribute('href')) : '';
+      if (!path) return null;
+      var title = (doc.title || '').trim();
+      var m = title.match(/^(.+?)\s*:\s*Station de ski\s*(.*?)\s*\|/i);
+      var h1 = doc.querySelector('h1');
+      var name = m ? m[1] : (h1 ? h1.textContent.split(':')[0].trim() : '');
+      return { name: name || slug.replace(/-/g, ' '), massif: m ? m[2] : '', alpy: path };
+    }).catch(function () { return undefined; }); // undefined = réessayer plus tard
+  }
+
+  function readCache() {
+    try {
+      var c = JSON.parse(localStorage.getItem(CACHE_KEY) || 'null');
+      if (c && Date.now() - c.t < CACHE_TTL) return c.fiches || {};
+    } catch (e) { /* navigation privée, stockage bloqué */ }
+    return {};
+  }
+  function writeCache(fiches) {
+    try { localStorage.setItem(CACHE_KEY, JSON.stringify({ t: Date.now(), fiches: fiches })); } catch (e) { /* idem */ }
+  }
+
+  function filterPublished(data, slugs) {
+    var known = data.stations || {};
+    if (!slugs) return { massifs: data.massifs, stations: known, all: known };
+    var shown = {};
+    var skip = data.sansAlpy || [];
+    var cache = readCache();
+    var toRead = [];
+    slugs.forEach(function (slug) {
+      if (known[slug]) shown[slug] = known[slug];
+      else if (skip.indexOf(slug) < 0) {
+        if (cache.hasOwnProperty(slug)) { if (cache[slug]) shown[slug] = cache[slug]; }
+        else if (toRead.length < MAX_PAGES) toRead.push(slug);
+      }
+    });
+    return Promise.all(toRead.map(readStationPage)).then(function (found) {
+      toRead.forEach(function (slug, i) {
+        if (found[i] === undefined) return;
+        cache[slug] = found[i];
+        if (found[i]) shown[slug] = found[i];
+      });
+      if (toRead.length) writeCache(cache);
+      return { massifs: data.massifs, stations: shown, all: known };
+    });
+  }
+
   function loadStations(src) {
     if (!stationsPromise) {
-      stationsPromise = fetch(src)
+      var file = fetch(src)
         .then(function (r) {
           if (!r.ok) throw new Error('HTTP ' + r.status);
           return r.json();
@@ -42,6 +129,9 @@
           console.warn('[SQ Booking] Liste des stations indisponible :', err.message);
           return { massifs: [], stations: {} };
         });
+      stationsPromise = Promise.all([file, publishedSlugs()]).then(function (res) {
+        return filterPublished(res[0], res[1]);
+      });
     }
     return stationsPromise;
   }
@@ -134,7 +224,7 @@
     var slug = root.getAttribute('data-station') || '';
     var ownLink = root.getAttribute('data-alpy') || '';
     var ownName = root.getAttribute('data-name') || '';
-    var current = stations[slug];
+    var current = stations[slug] || (data.all || {})[slug];
     if (!current && alpyPath(ownLink)) {
       current = { name: ownName || slug.replace(/-/g, ' '), alpy: alpyPath(ownLink), massif: '' };
     }
@@ -175,10 +265,11 @@
       if (massifs.indexOf(m) < 0) massifs.push(m);
     });
     massifs.forEach(function (m) { groups[m] = el('optgroup', { label: m }); });
-    Object.keys(stations).forEach(function (k) {
-      var s = stations[k];
-      groups[s.massif || 'Autres stations'].appendChild(el('option', { value: s.alpy, text: s.name }));
-    });
+    Object.keys(stations).map(function (k) { return stations[k]; })
+      .sort(function (a, b) { return a.name.localeCompare(b.name, 'fr', { sensitivity: 'base' }); })
+      .forEach(function (s) {
+        groups[s.massif || 'Autres stations'].appendChild(el('option', { value: s.alpy, text: s.name }));
+      });
     massifs.forEach(function (m) { if (groups[m].children.length) select.appendChild(groups[m]); });
     if (current && !stations[slug]) {
       select.insertBefore(el('option', { value: current.alpy, text: current.name }), select.children[1]);

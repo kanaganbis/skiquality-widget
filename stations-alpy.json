@@ -1,5 +1,5 @@
 {
- "_doc": "Stations proposées par le widget de réservation Alpy (sq-booking). Clé = slug CMS. alpy = chemin après https://www.alpy.com/fr/location-ski/",
+ "_doc": "Stations proposées par le widget de réservation Alpy (sq-booking). Clé = slug CMS. alpy = chemin après https://www.alpy.com/fr/location-ski/. Sur skiquality.com, le widget ne montre que les stations dont la fiche est publiée (sitemap) et lit lui-même les fiches publiées absentes d'ici. sansAlpy = fiches publiées sans lien Alpy, à ne pas lire.",
  "massifs": [
   "Alpes du Nord",
   "Alpes du Sud",
@@ -9,6 +9,9 @@
   "Vosges",
   "Alpes suisses",
   "Andorre"
+ ],
+ "sansAlpy": [
+  "orelle"
  ],
  "stations": {
   "aillon-margeriaz": {
