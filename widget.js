@@ -54,8 +54,8 @@
     return alpyPromise;
   }
 
-  // Pays des magasins Alpy affichés (France, Suisse, Andorre).
-  var COUNTRIES = ['FR', 'CH', 'AD'];
+  // Pays des magasins Alpy affichés (France, Suisse, Andorre, Italie, Autriche).
+  var COUNTRIES = ['FR', 'CH', 'AD', 'IT', 'AT'];
 
   function parseAlpyCSV(text) {
     var lines = text.split('\n');

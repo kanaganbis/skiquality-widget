@@ -25,8 +25,8 @@ FEED_URL = "https://skiquality-alpy.doraine.workers.dev/"
 REFERER = "skiquality.com"
 # Garde-fou : on n'écrase rien si le total de magasins chute de plus de 20 %.
 MIN_RATIO = 0.8
-# Pays dont les magasins sont repris (France, Suisse, Andorre).
-COUNTRIES = ("FR", "CH", "AD")
+# Pays dont les magasins sont repris (France, Suisse, Andorre, Italie, Autriche).
+COUNTRIES = ("FR", "CH", "AD", "IT", "AT")
 # Rayon des suggestions station -> ville Alpy pour les stations non reliées.
 SUGGEST_KM = 15
 REQUIRED = ["country", "lang", "id", "name", "latitude", "longitude", "town_id"]
@@ -76,7 +76,7 @@ def parse_feed(text):
             "country": row.get("country"),
         })
     if not shops:
-        raise FeedError("Aucun magasin FR / CH / AD dans le flux.")
+        raise FeedError("Aucun magasin FR / CH / AD / IT / AT dans le flux.")
     return shops
 
 

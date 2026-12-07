@@ -42,7 +42,7 @@ class Base(unittest.TestCase):
             row("1", "10", "Bravo", 45.0, 6.0), row("2", "10", "Alpha Sport", 45.0, 6.01),
             row("3", "20", "Charlie", 45.5, 6.5), row("4", "30", "Delta", 46.0, 7.0),
             row("99", "10", "Nouveau", 45.0, 6.02), row("98", "99", "Ailleurs", 40.0, 1.0),
-            row("97", "10", "Italie", 45.0, 6.0, country="IT"),
+            row("97", "10", "Allemagne", 45.0, 6.0, country="DE"),
             row("95", "40", "Zermatt Sport", 46.02, 7.75, country="CH"),
             row("94", "50", "Soldeu Ski", 42.58, 1.67, country="AD"),
             row("96", "10", "Anglais", 45.0, 6.0, lang="en"),

@@ -23,7 +23,7 @@ Décocher « Simulation » pour appliquer.
    et « Suggestions pour stations-towns.json » (villes ayant un magasin à moins de 15 km de la station).
 3. Lancer la mise à jour.
 
-Pays pris en compte : France, Suisse et Andorre (`COUNTRIES` dans `scripts/update_shops.py` et `widget.js`).
+Pays pris en compte : France, Suisse, Andorre, Italie et Autriche (`COUNTRIES` dans `scripts/update_shops.py` et `widget.js`).
 
 ## Garde-fous
 - Le fichier n'est pas modifié si le nombre total de magasins chute de plus de 20 %.
