@@ -1,5 +1,14 @@
 {
   "stations": {
+    "3-zinnen-dolomites": {
+      "name": "3 Zinnen Dolomites",
+      "center": [
+        46.7268,
+        12.3025
+      ],
+      "zoom": 13,
+      "shops": []
+    },
     "aillon-margeriaz": {
       "name": "Aillon-Margeriaz",
       "center": [
@@ -174,6 +183,15 @@
         }
       ]
     },
+    "alta-badia": {
+      "name": "Alta Badia",
+      "center": [
+        46.5892,
+        11.8788
+      ],
+      "zoom": 13,
+      "shops": []
+    },
     "andermatt": {
       "name": "Andermatt",
       "center": [
@@ -225,6 +243,15 @@
           "website": "https://www.alpy.com/fr/location-ski/parameters/4363?referer=skiquality.com"
         }
       ]
+    },
+    "arabba-marmolada": {
+      "name": "Arabba-Marmolada",
+      "center": [
+        46.4974,
+        11.8775
+      ],
+      "zoom": 13,
+      "shops": []
     },
     "areches-beaufort": {
       "name": "Arêches-Beaufort ",
@@ -490,6 +517,15 @@
         }
       ]
     },
+    "bardonecchia": {
+      "name": "Bardonecchia",
+      "center": [
+        45.0773,
+        6.7047
+      ],
+      "zoom": 13,
+      "shops": []
+    },
     "bernex": {
       "name": "Bernex",
       "center": [
@@ -543,6 +579,24 @@
           "website": "https://www.alpy.com/fr/location-ski/parameters/514?referer=skiquality.com"
         }
       ]
+    },
+    "bormio": {
+      "name": "Bormio",
+      "center": [
+        46.4682,
+        10.3703
+      ],
+      "zoom": 13,
+      "shops": []
+    },
+    "breuil-cervinia": {
+      "name": "Breuil-Cervinia",
+      "center": [
+        45.9372,
+        7.6267
+      ],
+      "zoom": 13,
+      "shops": []
     },
     "briancon": {
       "name": "Briançon",
@@ -807,6 +861,15 @@
         }
       ]
     },
+    "champoluc": {
+      "name": "Champoluc",
+      "center": [
+        45.7922,
+        7.7271
+      ],
+      "zoom": 13,
+      "shops": []
+    },
     "chamrousse": {
       "name": "Chamrousse",
       "center": [
@@ -899,6 +962,15 @@
         }
       ]
     },
+    "claviere": {
+      "name": "Claviere",
+      "center": [
+        44.9388,
+        6.7462
+      ],
+      "zoom": 13,
+      "shops": []
+    },
     "combloux": {
       "name": "Combloux ",
       "center": [
@@ -916,6 +988,15 @@
           "website": "https://www.alpy.com/fr/location-ski/parameters/199?referer=skiquality.com"
         }
       ]
+    },
+    "cortina-d-ampezzo": {
+      "name": "Cortina d'Ampezzo",
+      "center": [
+        46.5362,
+        12.1357
+      ],
+      "zoom": 13,
+      "shops": []
     },
     "courchevel": {
       "name": "Courchevel ",
@@ -982,6 +1063,15 @@
           "website": "https://www.alpy.com/fr/location-ski/parameters/4332?referer=skiquality.com"
         }
       ]
+    },
+    "courmayeur": {
+      "name": "Courmayeur",
+      "center": [
+        45.7968,
+        6.9697
+      ],
+      "zoom": 13,
+      "shops": []
     },
     "crans-montana": {
       "name": "Crans-Montana",
@@ -1189,6 +1279,15 @@
         }
       ]
     },
+    "folgarida-marilleva": {
+      "name": "Folgarida-Marilleva",
+      "center": [
+        46.3203,
+        10.8019
+      ],
+      "zoom": 13,
+      "shops": []
+    },
     "font-romeu": {
       "name": "Font Romeu",
       "center": [
@@ -1270,6 +1369,15 @@
           "website": "https://www.alpy.com/fr/location-ski/parameters/4382?referer=skiquality.com"
         }
       ]
+    },
+    "galtur": {
+      "name": "Galtür",
+      "center": [
+        46.9667,
+        10.1833
+      ],
+      "zoom": 13,
+      "shops": []
     },
     "gourette": {
       "name": "Gourette",
@@ -1386,6 +1494,15 @@
         }
       ]
     },
+    "ischgl": {
+      "name": "Ischgl",
+      "center": [
+        47.0119,
+        10.2925
+      ],
+      "zoom": 13,
+      "shops": []
+    },
     "isola2000": {
       "name": "Isola2000",
       "center": [
@@ -1453,6 +1570,24 @@
           "website": "https://www.alpy.com/fr/location-ski/parameters/507?referer=skiquality.com"
         }
       ]
+    },
+    "kronplatz": {
+      "name": "Kronplatz",
+      "center": [
+        46.7414,
+        11.9381
+      ],
+      "zoom": 13,
+      "shops": []
+    },
+    "kuhtai": {
+      "name": "Kühtai",
+      "center": [
+        47.2136,
+        11.0233
+      ],
+      "zoom": 13,
+      "shops": []
     },
     "la-chapelle-dabondance": {
       "name": "La Chapelle-d'Abondance ",
@@ -1956,6 +2091,15 @@
         }
       ]
     },
+    "la-thuile": {
+      "name": "La Thuile",
+      "center": [
+        45.7103,
+        6.9442
+      ],
+      "zoom": 13,
+      "shops": []
+    },
     "la-toussuire": {
       "name": "La Toussuire ",
       "center": [
@@ -2170,6 +2314,15 @@
           "website": "https://www.alpy.com/fr/location-ski/parameters/4208?referer=skiquality.com"
         }
       ]
+    },
+    "lech-zurs-am-arlberg": {
+      "name": "Lech-Zürs am Arlberg",
+      "center": [
+        47.2083,
+        10.1417
+      ],
+      "zoom": 13,
+      "shops": []
     },
     "lenk-im-simmental": {
       "name": "Lenk im Simmental",
@@ -2921,6 +3074,24 @@
         }
       ]
     },
+    "livigno": {
+      "name": "Livigno",
+      "center": [
+        46.537,
+        10.136
+      ],
+      "zoom": 13,
+      "shops": []
+    },
+    "madonna-di-campiglio": {
+      "name": "Madonna di Campiglio",
+      "center": [
+        46.2321,
+        10.8268
+      ],
+      "zoom": 13,
+      "shops": []
+    },
     "megeve": {
       "name": "Megève ",
       "center": [
@@ -3315,6 +3486,15 @@
         }
       ]
     },
+    "nauders": {
+      "name": "Nauders",
+      "center": [
+        46.8917,
+        10.5
+      ],
+      "zoom": 13,
+      "shops": []
+    },
     "nendaz": {
       "name": "Nendaz",
       "center": [
@@ -3351,6 +3531,15 @@
         }
       ]
     },
+    "obergurgl-hochgurgl": {
+      "name": "Obergurgl-Hochgurgl",
+      "center": [
+        46.8703,
+        11.0275
+      ],
+      "zoom": 13,
+      "shops": []
+    },
     "orcieres-merlette": {
       "name": "Orcières Merlette",
       "center": [
@@ -3384,6 +3573,15 @@
           "website": "https://www.alpy.com/fr/location-ski/parameters/4021?referer=skiquality.com"
         }
       ]
+    },
+    "ortisei": {
+      "name": "Ortisei",
+      "center": [
+        46.5745,
+        11.6727
+      ],
+      "zoom": 13,
+      "shops": []
     },
     "oz-en-oisans": {
       "name": "Oz-en-Oisans",
@@ -3532,6 +3730,15 @@
           "website": "https://www.alpy.com/fr/location-ski/parameters/3814?referer=skiquality.com"
         }
       ]
+    },
+    "passo-tonale": {
+      "name": "Passo Tonale",
+      "center": [
+        46.256,
+        10.5783
+      ],
+      "zoom": 13,
+      "shops": []
     },
     "peisey-vallandry": {
       "name": "Peisey-Vallandry",
@@ -4211,6 +4418,15 @@
         }
       ]
     },
+    "sauze-d-oulx": {
+      "name": "Sauze d'Oulx",
+      "center": [
+        45.0225,
+        6.8572
+      ],
+      "zoom": 13,
+      "shops": []
+    },
     "savognin": {
       "name": "Savognin",
       "center": [
@@ -4427,6 +4643,15 @@
         }
       ]
     },
+    "sestriere": {
+      "name": "Sestriere",
+      "center": [
+        44.9589,
+        6.8775
+      ],
+      "zoom": 13,
+      "shops": []
+    },
     "sixt-fer-a-cheval": {
       "name": "Sixt-Fer-à-Cheval ",
       "center": [
@@ -4444,6 +4669,15 @@
           "website": "https://www.alpy.com/fr/location-ski/parameters/234?referer=skiquality.com"
         }
       ]
+    },
+    "solden": {
+      "name": "Sölden",
+      "center": [
+        46.9656,
+        11.0075
+      ],
+      "zoom": 13,
+      "shops": []
     },
     "soldeu": {
       "name": "Soldeu",
@@ -4478,6 +4712,15 @@
           "website": "https://www.alpy.com/fr/location-ski/parameters/7007?referer=skiquality.com"
         }
       ]
+    },
+    "st-anton-am-arlberg": {
+      "name": "St. Anton am Arlberg",
+      "center": [
+        47.1297,
+        10.2683
+      ],
+      "zoom": 13,
+      "shops": []
     },
     "super-besse": {
       "name": "Super Besse",
@@ -4702,6 +4945,24 @@
         }
       ]
     },
+    "val-di-fassa": {
+      "name": "Val di Fassa",
+      "center": [
+        46.4119,
+        11.6714
+      ],
+      "zoom": 13,
+      "shops": []
+    },
+    "val-di-sole": {
+      "name": "Val di Sole",
+      "center": [
+        46.3608,
+        10.7536
+      ],
+      "zoom": 13,
+      "shops": []
+    },
     "val-disere": {
       "name": "Val d'Isère ",
       "center": [
@@ -4791,6 +5052,15 @@
           "website": "https://www.alpy.com/fr/location-ski/parameters/4300?referer=skiquality.com"
         }
       ]
+    },
+    "val-gardena": {
+      "name": "Val Gardena",
+      "center": [
+        46.5558,
+        11.7749
+      ],
+      "zoom": 13,
+      "shops": []
     },
     "val-thorens": {
       "name": "Val Thorens ",

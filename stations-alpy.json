@@ -8,10 +8,14 @@
   "Jura",
   "Vosges",
   "Alpes suisses",
-  "Andorre"
+  "Andorre",
+  "Alpes italiennes",
+  "Alpes autrichiennes"
  ],
  "sansAlpy": [
-  "orelle"
+  "orelle",
+  "madesimo",
+  "alpe-di-siusi"
  ],
  "stations": {
   "aillon-margeriaz": {
@@ -568,6 +572,156 @@
    "name": "Zermatt",
    "massif": "Alpes suisses",
    "alpy": "suisse/wallis/zermatt"
+  },
+  "breuil-cervinia": {
+   "name": "Breuil-Cervinia",
+   "massif": "Alpes italiennes",
+   "alpy": "italie/valle-daosta/breuil-cervinia"
+  },
+  "courmayeur": {
+   "name": "Courmayeur",
+   "massif": "Alpes italiennes",
+   "alpy": "italie/valle-daosta/courmayeur"
+  },
+  "la-thuile": {
+   "name": "La Thuile",
+   "massif": "Alpes italiennes",
+   "alpy": "italie/valle-daosta/la-thuile"
+  },
+  "champoluc": {
+   "name": "Champoluc",
+   "massif": "Alpes italiennes",
+   "alpy": "italie/valle-daosta/champoluc"
+  },
+  "sestriere": {
+   "name": "Sestriere",
+   "massif": "Alpes italiennes",
+   "alpy": "italie/piemonte/sestriere"
+  },
+  "sauze-d-oulx": {
+   "name": "Sauze d'Oulx",
+   "massif": "Alpes italiennes",
+   "alpy": "italie/piemonte/sauze-doulx"
+  },
+  "bardonecchia": {
+   "name": "Bardonecchia",
+   "massif": "Alpes italiennes",
+   "alpy": "italie/piemonte/bardonecchia"
+  },
+  "claviere": {
+   "name": "Claviere",
+   "massif": "Alpes italiennes",
+   "alpy": "italie/piemonte/claviere"
+  },
+  "livigno": {
+   "name": "Livigno",
+   "massif": "Alpes italiennes",
+   "alpy": "italie/lombardei/livigno"
+  },
+  "bormio": {
+   "name": "Bormio",
+   "massif": "Alpes italiennes",
+   "alpy": "italie/lombardei/bormio"
+  },
+  "madonna-di-campiglio": {
+   "name": "Madonna di Campiglio",
+   "massif": "Alpes italiennes",
+   "alpy": "italie/trentiono-alto-adige/madonna-di-campiglio"
+  },
+  "val-gardena": {
+   "name": "Val Gardena",
+   "massif": "Alpes italiennes",
+   "alpy": "italie/suedtirol/val-gardena-groeden"
+  },
+  "alta-badia": {
+   "name": "Alta Badia",
+   "massif": "Alpes italiennes",
+   "alpy": "italie/suedtirol/corvara"
+  },
+  "kronplatz": {
+   "name": "Kronplatz",
+   "massif": "Alpes italiennes",
+   "alpy": "italie/suedtirol/reischach-riscone"
+  },
+  "val-di-fassa": {
+   "name": "Val di Fassa",
+   "massif": "Alpes italiennes",
+   "alpy": "italie/trentiono-alto-adige/canazei"
+  },
+  "cortina-d-ampezzo": {
+   "name": "Cortina d'Ampezzo",
+   "massif": "Alpes italiennes",
+   "alpy": "italie/venezien/cortina-dampezzo"
+  },
+  "arabba-marmolada": {
+   "name": "Arabba-Marmolada",
+   "massif": "Alpes italiennes",
+   "alpy": "italie/venezien/arabba"
+  },
+  "3-zinnen-dolomites": {
+   "name": "3 Zinnen Dolomites",
+   "massif": "Alpes italiennes",
+   "alpy": "italie/suedtirol/sexten"
+  },
+  "val-di-sole": {
+   "name": "Val di Sole",
+   "massif": "Alpes italiennes",
+   "alpy": "italie/trentino-alto-adige/commezzadura"
+  },
+  "passo-tonale": {
+   "name": "Passo Tonale",
+   "massif": "Alpes italiennes",
+   "alpy": "italie/trentino-alto-adige/passo-del-tonale"
+  },
+  "folgarida-marilleva": {
+   "name": "Folgarida-Marilleva",
+   "massif": "Alpes italiennes",
+   "alpy": "italie/trentiono-alto-adige/folgarida"
+  },
+  "ortisei": {
+   "name": "Ortisei",
+   "massif": "Alpes italiennes",
+   "alpy": "italie/suedtirol/st-ulrich-ortisei"
+  },
+  "ischgl": {
+   "name": "Ischgl",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/tyrol/ischgl"
+  },
+  "st-anton-am-arlberg": {
+   "name": "St. Anton am Arlberg",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/tyrol/st-anton-am-arlberg"
+  },
+  "lech-zurs-am-arlberg": {
+   "name": "Lech-Zürs am Arlberg",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/tyrol/lech-am-arlberg"
+  },
+  "solden": {
+   "name": "Sölden",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/tyrol/soelden"
+  },
+  "obergurgl-hochgurgl": {
+   "name": "Obergurgl-Hochgurgl",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/tyrol/obergurgl"
+  },
+  "kuhtai": {
+   "name": "Kühtai",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/tyrol/kuehtai"
+  },
+  "nauders": {
+   "name": "Nauders",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/tyrol/nauders"
+  },
+  "galtur": {
+   "name": "Galtür",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/tyrol/galtuer"
   }
  }
 }
