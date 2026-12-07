@@ -15,7 +15,9 @@
  "sansAlpy": [
   "orelle",
   "madesimo",
-  "alpe-di-siusi"
+  "alpe-di-siusi",
+  "wildschoenau",
+  "leogang"
  ],
  "stations": {
   "aillon-margeriaz": {
@@ -722,6 +724,116 @@
    "name": "Galtür",
    "massif": "Alpes autrichiennes",
    "alpy": "autriche/tyrol/galtuer"
+  },
+  "innsbruck-axamer-lizum": {
+   "name": "Innsbruck / Axamer Lizum",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/tyrol/lizum"
+  },
+  "seefeld": {
+   "name": "Seefeld",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/tyrol/seefeld"
+  },
+  "mayrhofen": {
+   "name": "Mayrhofen",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/tyrol/mayrhofen"
+  },
+  "zillertal-arena": {
+   "name": "Zillertal Arena",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/tyrol/gerlos"
+  },
+  "hintertux": {
+   "name": "Hintertux",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/tyrol/tux"
+  },
+  "kaltenbach-hochzillertal": {
+   "name": "Kaltenbach / Hochzillertal",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/tyrol/kaltenbach"
+  },
+  "zell-am-ziller": {
+   "name": "Zell am Ziller",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/tyrol/zellbergeben"
+  },
+  "gerlos": {
+   "name": "Gerlos",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/tyrol/gerlos"
+  },
+  "kitzbuehel": {
+   "name": "Kitzbühel",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/tyrol/kitzbuehel"
+  },
+  "kirchberg": {
+   "name": "Kirchberg in Tirol",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/tyrol/kirchberg"
+  },
+  "skiwelt-wilder-kaiser": {
+   "name": "SkiWelt Wilder Kaiser",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/tyrol/ellmau"
+  },
+  "st-johann-in-tirol": {
+   "name": "St. Johann in Tirol",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/tyrol/st-johann-in-tirol"
+  },
+  "westendorf": {
+   "name": "Westendorf",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/tyrol/westendorf"
+  },
+  "hopfgarten": {
+   "name": "Hopfgarten im Brixental",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/tyrol/hopfgarten-im-brixental"
+  },
+  "alpbach": {
+   "name": "Alpbach",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/tyrol/alpbach"
+  },
+  "zell-am-see-kaprun": {
+   "name": "Zell am See-Kaprun",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/salzbourg/zell-am-see"
+  },
+  "saalbach-hinterglemm": {
+   "name": "Saalbach-Hinterglemm",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/salzbourg/saalbach"
+  },
+  "flachau": {
+   "name": "Flachau",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/salzbourg/flachau"
+  },
+  "obertauern": {
+   "name": "Obertauern",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/salzbourg/obertauern"
+  },
+  "bad-gastein": {
+   "name": "Bad Gastein",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/salzbourg/bad-gastein"
+  },
+  "schladming": {
+   "name": "Schladming",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/styrie/schladming"
+  },
+  "ramsau-am-dachstein": {
+   "name": "Ramsau am Dachstein",
+   "massif": "Alpes autrichiennes",
+   "alpy": "autriche/styrie/ramsau"
   }
  }
 }

@@ -7,7 +7,32 @@
         12.3025
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "440",
+          "name": "Italo Sport",
+          "lat": 46.72629,
+          "lng": 12.22312,
+          "address": "Via Dolomiti, 7",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/440?referer=skiquality.com"
+        },
+        {
+          "id": "2402",
+          "name": "Rent and Go Drei Zinnen SKI & BIKE",
+          "lat": 46.73134,
+          "lng": 12.32876,
+          "address": "Schattenweg (Talstation Kabinenbahn) - Via Ombrosa (Stazione a valle Cabinovia)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2402?referer=skiquality.com"
+        },
+        {
+          "id": "2150",
+          "name": "Rent and Go Sexten/Moos",
+          "lat": 46.69115,
+          "lng": 12.3656,
+          "address": "Sankt-Josef-Straße 15 - Via San Giuseppe, 15",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2150?referer=skiquality.com"
+        }
+      ]
     },
     "aillon-margeriaz": {
       "name": "Aillon-Margeriaz",
@@ -42,6 +67,40 @@
           "lng": 6.336301,
           "address": "Les Vernataux - Le mollard",
           "website": "https://www.alpy.com/fr/location-ski/parameters/314?referer=skiquality.com"
+        }
+      ]
+    },
+    "alpbach": {
+      "name": "Alpbach",
+      "center": [
+        47.3983,
+        11.9436
+      ],
+      "zoom": 13,
+      "shops": [
+        {
+          "id": "63",
+          "name": "Sport Conny's",
+          "lat": 47.39931,
+          "lng": 11.94273,
+          "address": "Alpbach 184b (Dorf / town)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/63?referer=skiquality.com"
+        },
+        {
+          "id": "2429",
+          "name": "Sport H&N",
+          "lat": 47.41525,
+          "lng": 11.88002,
+          "address": "Familienjet Reitherkogelbahn Talstation / valley station",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2429?referer=skiquality.com"
+        },
+        {
+          "id": "2432",
+          "name": "Sport H&N Easy Rent",
+          "lat": 47.37129,
+          "lng": 11.92909,
+          "address": "Gondelbahn Wiedersbergerhorn Bergstation / mountain station",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2432?referer=skiquality.com"
         }
       ]
     },
@@ -190,7 +249,56 @@
         11.8788
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "421",
+          "name": "Alta Badia Shop & Rental",
+          "lat": 46.57024,
+          "lng": 11.93328,
+          "address": "Str. Micura de Rü 48",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/421?referer=skiquality.com"
+        },
+        {
+          "id": "420",
+          "name": "Alta Badia Sport – Shop & Rental",
+          "lat": 46.5835,
+          "lng": 11.90394,
+          "address": "Strada Colz 56",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/420?referer=skiquality.com"
+        },
+        {
+          "id": "4872",
+          "name": "SKI TOP BADIA",
+          "lat": 46.60952,
+          "lng": 11.89535,
+          "address": "Via S. Linert, 3",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4872?referer=skiquality.com"
+        },
+        {
+          "id": "4873",
+          "name": "SKI TOP LA VAL",
+          "lat": 46.65795,
+          "lng": 11.92377,
+          "address": "Via Senese, 22",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4873?referer=skiquality.com"
+        },
+        {
+          "id": "1169",
+          "name": "Sport Kostner",
+          "lat": 46.5472,
+          "lng": 11.87588,
+          "address": "Str. Col Alt 90",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1169?referer=skiquality.com"
+        },
+        {
+          "id": "4801",
+          "name": "Sport Pescosta",
+          "lat": 46.55368,
+          "lng": 11.85303,
+          "address": "Str. Col Pradat 45",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4801?referer=skiquality.com"
+        }
+      ]
     },
     "andermatt": {
       "name": "Andermatt",
@@ -251,7 +359,32 @@
         11.8775
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "465",
+          "name": "Limitt",
+          "lat": 46.49635,
+          "lng": 11.8753,
+          "address": "Via Piagn, 2",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/465?referer=skiquality.com"
+        },
+        {
+          "id": "5024",
+          "name": "OKAY rent",
+          "lat": 46.49731,
+          "lng": 11.87345,
+          "address": "Via Boè - Arabba, 7",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/5024?referer=skiquality.com"
+        },
+        {
+          "id": "5025",
+          "name": "Orizon",
+          "lat": 46.49612,
+          "lng": 11.86974,
+          "address": "Via Precumon-Arabba, 20",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/5025?referer=skiquality.com"
+        }
+      ]
     },
     "areches-beaufort": {
       "name": "Arêches-Beaufort ",
@@ -517,6 +650,32 @@
         }
       ]
     },
+    "bad-gastein": {
+      "name": "Bad Gastein",
+      "center": [
+        47.1167,
+        13.1333
+      ],
+      "zoom": 13,
+      "shops": [
+        {
+          "id": "4051",
+          "name": "Alpen Parks Sport",
+          "lat": 47.16893,
+          "lng": 13.11038,
+          "address": "Pyrkerstraße 21",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4051?referer=skiquality.com"
+        },
+        {
+          "id": "1998",
+          "name": "Hervis Bad Gastein Zentrum",
+          "lat": 47.11177,
+          "lng": 13.13291,
+          "address": "Pyrkershöhnstraße 1, direkte Nähe zum Lifteinstieg, direct by the valley station",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1998?referer=skiquality.com"
+        }
+      ]
+    },
     "bardonecchia": {
       "name": "Bardonecchia",
       "center": [
@@ -524,7 +683,16 @@
         6.7047
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "415",
+          "name": "Ski Sport Dain",
+          "lat": 45.07059,
+          "lng": 6.69486,
+          "address": "Campo Smith, 4",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/415?referer=skiquality.com"
+        }
+      ]
     },
     "bernex": {
       "name": "Bernex",
@@ -587,7 +755,64 @@
         10.3703
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "2141",
+          "name": "Cecco Sport1",
+          "lat": 46.4624,
+          "lng": 10.3722,
+          "address": "via Battaglion Morbegno 26",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2141?referer=skiquality.com"
+        },
+        {
+          "id": "405",
+          "name": "Cecco Sport2",
+          "lat": 46.46435,
+          "lng": 10.37665,
+          "address": "Via Funivia, 55",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/405?referer=skiquality.com"
+        },
+        {
+          "id": "407",
+          "name": "Celsino Sport",
+          "lat": 46.46329,
+          "lng": 10.37416,
+          "address": "Via Battaglion Morbegno, 1",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/407?referer=skiquality.com"
+        },
+        {
+          "id": "406",
+          "name": "Celso Sport",
+          "lat": 46.46457,
+          "lng": 10.37513,
+          "address": "Via Vallecetta, 5",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/406?referer=skiquality.com"
+        },
+        {
+          "id": "1822",
+          "name": "Celso Sport Bormio 2000",
+          "lat": 46.4442,
+          "lng": 10.38854,
+          "address": "Galleria commerciale Bormio 2000 - Via Buccellina, 1",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1822?referer=skiquality.com"
+        },
+        {
+          "id": "4700",
+          "name": "Celso Sport Bormio 2000 Contea",
+          "lat": 46.44469,
+          "lng": 10.38919,
+          "address": "Via Bucellina, 1 Located after the self service restaurant",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4700?referer=skiquality.com"
+        },
+        {
+          "id": "2352",
+          "name": "Okgo",
+          "lat": 46.46264,
+          "lng": 10.37261,
+          "address": "Via Battaglion Morbegno, 16",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2352?referer=skiquality.com"
+        }
+      ]
     },
     "breuil-cervinia": {
       "name": "Breuil-Cervinia",
@@ -596,7 +821,40 @@
         7.6267
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "461",
+          "name": "Cervinia 2001",
+          "lat": 45.93512,
+          "lng": 7.63066,
+          "address": "Via Carrel, 11",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/461?referer=skiquality.com"
+        },
+        {
+          "id": "7018",
+          "name": "GalSport Valtournenche",
+          "lat": 45.88815,
+          "lng": 7.62389,
+          "address": "Plan de la Glaea 1, 11028 Valtournenche (AO)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/7018?referer=skiquality.com"
+        },
+        {
+          "id": "1823",
+          "name": "Sport Center",
+          "lat": 45.93703,
+          "lng": 7.62941,
+          "address": "Piazza Guide Maquignaz 5",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1823?referer=skiquality.com"
+        },
+        {
+          "id": "2398",
+          "name": "Top One - Ski Rental",
+          "lat": 45.93638,
+          "lng": 7.63048,
+          "address": "Via Carrel, 34",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2398?referer=skiquality.com"
+        }
+      ]
     },
     "briancon": {
       "name": "Briançon",
@@ -868,7 +1126,16 @@
         7.7271
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "462",
+          "name": "Ski-Rent La Glisse",
+          "lat": 45.83502,
+          "lng": 7.72893,
+          "address": "Route Ramey, 65",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/462?referer=skiquality.com"
+        }
+      ]
     },
     "chamrousse": {
       "name": "Chamrousse",
@@ -969,7 +1236,32 @@
         6.7462
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "2401",
+          "name": "Action Ski Rent",
+          "lat": 44.95854,
+          "lng": 6.8066,
+          "address": "Frazione Sansicario Res. 23",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2401?referer=skiquality.com"
+        },
+        {
+          "id": "4238",
+          "name": "Noleggio Scuola Sci Claviere",
+          "lat": 44.93869,
+          "lng": 6.75137,
+          "address": "Strada Valle Gimont 4,",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4238?referer=skiquality.com"
+        },
+        {
+          "id": "416",
+          "name": "Ski Lodge - Noleggio Riparazioni Shop",
+          "lat": 44.93906,
+          "lng": 6.75045,
+          "address": "Via Nazionale, 16/a",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/416?referer=skiquality.com"
+        }
+      ]
     },
     "combloux": {
       "name": "Combloux ",
@@ -996,7 +1288,48 @@
         12.1357
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "5064",
+          "name": "Boarderline",
+          "lat": 46.53825,
+          "lng": 12.13836,
+          "address": "Via XXIX Maggio 13/b",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/5064?referer=skiquality.com"
+        },
+        {
+          "id": "4779",
+          "name": "Cortina Pro Sport",
+          "lat": 46.53936,
+          "lng": 12.13526,
+          "address": "Piazza Pittori Fratelli Ghedina, 8",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4779?referer=skiquality.com"
+        },
+        {
+          "id": "4770",
+          "name": "Promescaiol Cortina",
+          "lat": 46.53889,
+          "lng": 12.13386,
+          "address": "Via Cesare Battisti, 53",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4770?referer=skiquality.com"
+        },
+        {
+          "id": "1239",
+          "name": "Ski System Cortina",
+          "lat": 46.55164,
+          "lng": 12.12975,
+          "address": "via Cademai 14",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1239?referer=skiquality.com"
+        },
+        {
+          "id": "2106",
+          "name": "Snow Service 3 Cortina",
+          "lat": 46.54077,
+          "lng": 12.13528,
+          "address": "Corso Italia 206",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2106?referer=skiquality.com"
+        }
+      ]
     },
     "courchevel": {
       "name": "Courchevel ",
@@ -1071,7 +1404,24 @@
         6.9697
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "463",
+          "name": "4810 Rental- ski hire",
+          "lat": 45.79365,
+          "lng": 6.96586,
+          "address": "Village Grivel Via des Forges, 3",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/463?referer=skiquality.com"
+        },
+        {
+          "id": "5062",
+          "name": "Savoye Sport",
+          "lat": 45.78978,
+          "lng": 6.96417,
+          "address": "Via mont chetif 8",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/5062?referer=skiquality.com"
+        }
+      ]
     },
     "crans-montana": {
       "name": "Crans-Montana",
@@ -1237,6 +1587,40 @@
         }
       ]
     },
+    "flachau": {
+      "name": "Flachau",
+      "center": [
+        47.3473,
+        13.3883
+      ],
+      "zoom": 13,
+      "shops": [
+        {
+          "id": "4385",
+          "name": "Fischis Skischule",
+          "lat": 47.34458,
+          "lng": 13.39192,
+          "address": "Dorfstraße 130",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4385?referer=skiquality.com"
+        },
+        {
+          "id": "1029",
+          "name": "Skistadl Wagrain",
+          "lat": 47.32923,
+          "lng": 13.3,
+          "address": "Markt 57 a",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1029?referer=skiquality.com"
+        },
+        {
+          "id": "2409",
+          "name": "SPIZ Wagrain",
+          "lat": 47.33266,
+          "lng": 13.29628,
+          "address": "Markt 16",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2409?referer=skiquality.com"
+        }
+      ]
+    },
     "flaine": {
       "name": "Flaine ",
       "center": [
@@ -1286,7 +1670,72 @@
         10.8019
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "4399",
+          "name": "Boarder King Shop  Snowboards House",
+          "lat": 46.3192,
+          "lng": 10.83635,
+          "address": "Stazione Telecabina Daolasa 10",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4399?referer=skiquality.com"
+        },
+        {
+          "id": "1734",
+          "name": "Folgarida Sport",
+          "lat": 46.30359,
+          "lng": 10.85948,
+          "address": "Piazzale Telecabina, 4/5",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1734?referer=skiquality.com"
+        },
+        {
+          "id": "2367",
+          "name": "Noleggio Sci Cavallero",
+          "lat": 46.30117,
+          "lng": 10.81019,
+          "address": "Località Marilleva 1400 - Mezzana c/o International Bar",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2367?referer=skiquality.com"
+        },
+        {
+          "id": "2358",
+          "name": "PM Store",
+          "lat": 46.30363,
+          "lng": 10.85973,
+          "address": "Piazzale Folgarida, 19",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2358?referer=skiquality.com"
+        },
+        {
+          "id": "4769",
+          "name": "Promescaiol Daolasa",
+          "lat": 46.27987,
+          "lng": 10.8319,
+          "address": "Stazione telecabina Daolasa",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4769?referer=skiquality.com"
+        },
+        {
+          "id": "7001",
+          "name": "Promescaiol Daolasa Valle",
+          "lat": 46.31947,
+          "lng": 10.83661,
+          "address": "Piazzale Telecabina, Frazione Daolasa, 38020 Commezzadura (TN), Italia",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/7001?referer=skiquality.com"
+        },
+        {
+          "id": "4768",
+          "name": "Promescaiol Folgarida",
+          "lat": 46.28963,
+          "lng": 10.85115,
+          "address": "presso arrivo telecabina Folgarida e Belvedere a 1800m, Malghet Aut - Monte Vigo",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4768?referer=skiquality.com"
+        },
+        {
+          "id": "5028",
+          "name": "Rent Ski Z-One",
+          "lat": 46.30211,
+          "lng": 10.8114,
+          "address": "Località Marilleva 1400",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/5028?referer=skiquality.com"
+        }
+      ]
     },
     "font-romeu": {
       "name": "Font Romeu",
@@ -1377,7 +1826,42 @@
         10.1833
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "77",
+          "name": "Sport Walter",
+          "lat": 46.96853,
+          "lng": 10.18766,
+          "address": "Dorfplatz Zentrum/center square Galtür",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/77?referer=skiquality.com"
+        },
+        {
+          "id": "78",
+          "name": "Sport Walter",
+          "lat": 46.96463,
+          "lng": 10.16219,
+          "address": "Talstation/valley station Birkhahnbahn (Ortsteil/district Wirl)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/78?referer=skiquality.com"
+        }
+      ]
+    },
+    "gerlos": {
+      "name": "Gerlos",
+      "center": [
+        47.2242,
+        12.0386
+      ],
+      "zoom": 13,
+      "shops": [
+        {
+          "id": "4033",
+          "name": "Sport Egger",
+          "lat": 47.22616,
+          "lng": 12.04013,
+          "address": "Gerlos Ort 206",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4033?referer=skiquality.com"
+        }
+      ]
     },
     "gourette": {
       "name": "Gourette",
@@ -1494,6 +1978,84 @@
         }
       ]
     },
+    "hintertux": {
+      "name": "Hintertux",
+      "center": [
+        47.0953,
+        11.6853
+      ],
+      "zoom": 13,
+      "shops": [
+        {
+          "id": "2200",
+          "name": "Bernhard Sport & Mode",
+          "lat": 47.15378,
+          "lng": 11.72516,
+          "address": "Lanersbach 493",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2200?referer=skiquality.com"
+        },
+        {
+          "id": "2201",
+          "name": "Bernhard Sport & Mode",
+          "lat": 47.16259,
+          "lng": 11.74323,
+          "address": "Vorderlanersbach 261",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2201?referer=skiquality.com"
+        }
+      ]
+    },
+    "hopfgarten": {
+      "name": "Hopfgarten im Brixental",
+      "center": [
+        47.4494,
+        12.1572
+      ],
+      "zoom": 13,
+      "shops": [
+        {
+          "id": "748",
+          "name": "Skiverleih Kurz",
+          "lat": 47.44646,
+          "lng": 12.16166,
+          "address": "valley station/Talstation Berglift Hopfgarten",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/748?referer=skiquality.com"
+        }
+      ]
+    },
+    "innsbruck-axamer-lizum": {
+      "name": "Innsbruck / Axamer Lizum",
+      "center": [
+        47.1942,
+        11.3006
+      ],
+      "zoom": 13,
+      "shops": [
+        {
+          "id": "2568",
+          "name": "Sport News",
+          "lat": 47.23181,
+          "lng": 11.28796,
+          "address": "Innsbrucker Straße 53",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2568?referer=skiquality.com"
+        },
+        {
+          "id": "3792",
+          "name": "Tip-Top Skiverleih",
+          "lat": 47.19493,
+          "lng": 11.30204,
+          "address": "Schönbodenbahn im Skischulhaus Olympic",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/3792?referer=skiquality.com"
+        },
+        {
+          "id": "4257",
+          "name": "Tip-Top Skiverleih – Hoadlbahn",
+          "lat": 47.19407,
+          "lng": 11.30312,
+          "address": "Axamer Lizum 6",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4257?referer=skiquality.com"
+        }
+      ]
+    },
     "ischgl": {
       "name": "Ischgl",
       "center": [
@@ -1501,7 +2063,56 @@
         10.2925
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "4481",
+          "name": "Hervis Ischgl Zentrum",
+          "lat": 47.01155,
+          "lng": 10.29083,
+          "address": "Dorfstraße 59, direkte Nähe zum Lifteinstieg, directly by the liftstation",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4481?referer=skiquality.com"
+        },
+        {
+          "id": "3158",
+          "name": "Schikönig",
+          "lat": 47.03902,
+          "lng": 10.3318,
+          "address": "Gewerbepark Ulmich 695",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/3158?referer=skiquality.com"
+        },
+        {
+          "id": "2779",
+          "name": "Ski2Rent Ischgl",
+          "lat": 47.01437,
+          "lng": 10.29267,
+          "address": "Dorfstraße 24a, Direkt auf der neuen Parking Lounge / Directly on top of the new Parking Lounge",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2779?referer=skiquality.com"
+        },
+        {
+          "id": "5035",
+          "name": "Ski2Rent Zentrum Ischgl",
+          "lat": 47.01148,
+          "lng": 10.29067,
+          "address": "Dorfstrasse 52,  direkt gegenüber der Liftstation/directly opposite the Lift station",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/5035?referer=skiquality.com"
+        },
+        {
+          "id": "91",
+          "name": "Sport Adler",
+          "lat": 47.0094,
+          "lng": 10.28913,
+          "address": "Dorfstraße 75 (Silvrettabahn beim Parkplatz Talstation / valley station)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/91?referer=skiquality.com"
+        },
+        {
+          "id": "97",
+          "name": "Tom's Sporthütte",
+          "lat": 47.0613,
+          "lng": 10.369,
+          "address": "Tschatscha 664",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/97?referer=skiquality.com"
+        }
+      ]
     },
     "isola2000": {
       "name": "Isola2000",
@@ -1545,6 +2156,124 @@
         }
       ]
     },
+    "kaltenbach-hochzillertal": {
+      "name": "Kaltenbach / Hochzillertal",
+      "center": [
+        47.2869,
+        11.8728
+      ],
+      "zoom": 13,
+      "shops": [
+        {
+          "id": "3669",
+          "name": "Alpinschiverleih Zillertal-Fügen",
+          "lat": 47.33848,
+          "lng": 11.84431,
+          "address": "Pankrazbergstraße 50",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/3669?referer=skiquality.com"
+        },
+        {
+          "id": "3852",
+          "name": "Sport Stock Kaltenbach",
+          "lat": 47.28955,
+          "lng": 11.87288,
+          "address": "Postfeldstraße 7",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/3852?referer=skiquality.com"
+        }
+      ]
+    },
+    "kirchberg": {
+      "name": "Kirchberg in Tirol",
+      "center": [
+        47.4456,
+        12.3164
+      ],
+      "zoom": 13,
+      "shops": [
+        {
+          "id": "2406",
+          "name": "Gerry Sport",
+          "lat": 47.43891,
+          "lng": 12.32051,
+          "address": "Aschauer Straße 39",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2406?referer=skiquality.com"
+        },
+        {
+          "id": "2556",
+          "name": "Gerry Sport",
+          "lat": 47.43946,
+          "lng": 12.3251,
+          "address": "Maierlweg 13 (Maierl Talstation/valley station)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2556?referer=skiquality.com"
+        },
+        {
+          "id": "4784",
+          "name": "Hervis Kirchberg",
+          "lat": 47.44542,
+          "lng": 12.31318,
+          "address": "Lendstraße 16",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4784?referer=skiquality.com"
+        },
+        {
+          "id": "2537",
+          "name": "Ski Sport Andi",
+          "lat": 47.45083,
+          "lng": 12.33823,
+          "address": "Klausen 10 (Fleckalmbahn Talstation/valley station)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2537?referer=skiquality.com"
+        },
+        {
+          "id": "4681",
+          "name": "Sports Kirchberg",
+          "lat": 47.447,
+          "lng": 12.31419,
+          "address": "Dorfplatz 7",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4681?referer=skiquality.com"
+        },
+        {
+          "id": "4803",
+          "name": "Sports Kirchberg",
+          "lat": 47.44545,
+          "lng": 12.31644,
+          "address": "Möselgasse 1",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4803?referer=skiquality.com"
+        }
+      ]
+    },
+    "kitzbuehel": {
+      "name": "Kitzbühel",
+      "center": [
+        47.4461,
+        12.3922
+      ],
+      "zoom": 13,
+      "shops": [
+        {
+          "id": "3114",
+          "name": "Element3 – Skiverleih",
+          "lat": 47.44398,
+          "lng": 12.38993,
+          "address": "Josef-Herold-Straße 20",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/3114?referer=skiquality.com"
+        },
+        {
+          "id": "3117",
+          "name": "Element3 – Skiverleih",
+          "lat": 47.44478,
+          "lng": 12.39023,
+          "address": "Klostergasse 8",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/3117?referer=skiquality.com"
+        },
+        {
+          "id": "2113",
+          "name": "Hervis Kitzbühel Hahnenkammbahn",
+          "lat": 47.44348,
+          "lng": 12.39003,
+          "address": "Josef  Herold Straße 23",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2113?referer=skiquality.com"
+        }
+      ]
+    },
     "klosters": {
       "name": "Klosters",
       "center": [
@@ -1578,7 +2307,48 @@
         11.9381
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "431",
+          "name": "Rent and Go Kurt Ladstätter",
+          "lat": 46.74704,
+          "lng": 12.01125,
+          "address": "Weiler Gassl 21",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/431?referer=skiquality.com"
+        },
+        {
+          "id": "424",
+          "name": "Rentasport Kronplatz",
+          "lat": 46.77352,
+          "lng": 11.94287,
+          "address": "Seilbahnstraße 12/B - Via Funivia, 12/b",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/424?referer=skiquality.com"
+        },
+        {
+          "id": "4630",
+          "name": "ROC ski rental",
+          "lat": 46.77068,
+          "lng": 11.94268,
+          "address": "Via Funivia 6C (Seilbahnstraße 6C)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4630?referer=skiquality.com"
+        },
+        {
+          "id": "5030",
+          "name": "Ski Rental Cianross",
+          "lat": 46.69771,
+          "lng": 11.92816,
+          "address": "Str. Valiares, 31",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/5030?referer=skiquality.com"
+        },
+        {
+          "id": "5029",
+          "name": "Skisalon Miara",
+          "lat": 46.70445,
+          "lng": 11.93054,
+          "address": "Str. Plan de Corones, 76",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/5029?referer=skiquality.com"
+        }
+      ]
     },
     "kuhtai": {
       "name": "Kühtai",
@@ -1587,7 +2357,24 @@
         11.0233
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "5054",
+          "name": "Gerber Sports",
+          "lat": 47.21391,
+          "lng": 11.02283,
+          "address": "Kühtai 40, Hotel Mooshaus",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/5054?referer=skiquality.com"
+        },
+        {
+          "id": "5055",
+          "name": "Gerber Sports 2",
+          "lat": 47.21186,
+          "lng": 11.01505,
+          "address": "Kühtai 10, 3 Seen Haus",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/5055?referer=skiquality.com"
+        }
+      ]
     },
     "la-chapelle-dabondance": {
       "name": "La Chapelle-d'Abondance ",
@@ -2098,7 +2885,24 @@
         6.9442
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "464",
+          "name": "Only Ski & Snowboard",
+          "lat": 45.69907,
+          "lng": 6.93829,
+          "address": "Località Les Suches",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/464?referer=skiquality.com"
+        },
+        {
+          "id": "1827",
+          "name": "Only Ski Express",
+          "lat": 45.71258,
+          "lng": 6.94784,
+          "address": "Frazione Entrèves 136",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1827?referer=skiquality.com"
+        }
+      ]
     },
     "la-toussuire": {
       "name": "La Toussuire ",
@@ -2322,7 +3126,40 @@
         10.1417
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "4284",
+          "name": "INTERSPORT Arlberg – Rüfikopfbahn",
+          "lat": 47.20772,
+          "lng": 10.14192,
+          "address": "Dorf 138",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4284?referer=skiquality.com"
+        },
+        {
+          "id": "4283",
+          "name": "INTERSPORT Arlberg – Schlosskopfbahn",
+          "lat": 47.21183,
+          "lng": 10.14492,
+          "address": "Dorf 256",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4283?referer=skiquality.com"
+        },
+        {
+          "id": "4285",
+          "name": "INTERSPORT Arlberg – Sporthaus Lech",
+          "lat": 47.20906,
+          "lng": 10.1423,
+          "address": "Dorf 180",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4285?referer=skiquality.com"
+        },
+        {
+          "id": "5096",
+          "name": "Jug Sports - Steffisalp",
+          "lat": 47.26038,
+          "lng": 10.17567,
+          "address": "Warth 36",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/5096?referer=skiquality.com"
+        }
+      ]
     },
     "lenk-im-simmental": {
       "name": "Lenk im Simmental",
@@ -2349,6 +3186,15 @@
           "website": "https://www.alpy.com/fr/location-ski/parameters/4752?referer=skiquality.com"
         }
       ]
+    },
+    "leogang": {
+      "name": "Leogang",
+      "center": [
+        47.4348,
+        12.7504
+      ],
+      "zoom": 13,
+      "shops": []
     },
     "les-2-alpes": {
       "name": "Les 2 Alpes ",
@@ -3081,7 +3927,64 @@
         10.136
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "2361",
+          "name": "De Fox LIVIGNO",
+          "lat": 46.51708,
+          "lng": 10.12279,
+          "address": "VIA FREITA 1574",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2361?referer=skiquality.com"
+        },
+        {
+          "id": "2142",
+          "name": "Living Viaggi",
+          "lat": 46.54686,
+          "lng": 10.14096,
+          "address": "Via dala Gesa 610/a",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2142?referer=skiquality.com"
+        },
+        {
+          "id": "2349",
+          "name": "Noleggio Living N. 1",
+          "lat": 46.53599,
+          "lng": 10.13297,
+          "address": "Via Fontana N. 206",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2349?referer=skiquality.com"
+        },
+        {
+          "id": "413",
+          "name": "Rent and Go Amerikan",
+          "lat": 46.51371,
+          "lng": 10.12083,
+          "address": "Via Florin, 74",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/413?referer=skiquality.com"
+        },
+        {
+          "id": "4262",
+          "name": "Ski rent Zini",
+          "lat": 46.52457,
+          "lng": 10.12617,
+          "address": "via Saroch 822/h",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4262?referer=skiquality.com"
+        },
+        {
+          "id": "4403",
+          "name": "Sport Extreme",
+          "lat": 46.53734,
+          "lng": 10.13517,
+          "address": "VIA PRESTEFAN 14",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4403?referer=skiquality.com"
+        },
+        {
+          "id": "412",
+          "name": "Zinermann Sporting",
+          "lat": 46.53899,
+          "lng": 10.13599,
+          "address": "Via Plan, 21 h",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/412?referer=skiquality.com"
+        }
+      ]
     },
     "madonna-di-campiglio": {
       "name": "Madonna di Campiglio",
@@ -3090,7 +3993,90 @@
         10.8268
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "4762",
+          "name": "Campiglio Sport",
+          "lat": 46.22702,
+          "lng": 10.82599,
+          "address": "Viale Dolomiti di brenta, 50",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4762?referer=skiquality.com"
+        },
+        {
+          "id": "4680",
+          "name": "Dolomiti Ski Rent",
+          "lat": 46.22897,
+          "lng": 10.82627,
+          "address": "Viale Dolomiti di Brenta, 22 Pinzolo - Madonna di Campiglio",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4680?referer=skiquality.com"
+        },
+        {
+          "id": "3589",
+          "name": "Il Comodo Sci Pinzolo",
+          "lat": 46.16349,
+          "lng": 10.76566,
+          "address": "Viale Bolognini, 82",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/3589?referer=skiquality.com"
+        },
+        {
+          "id": "453",
+          "name": "Noleggio del Brenta Campiglio Nord",
+          "lat": 46.23387,
+          "lng": 10.82359,
+          "address": "Via Cima Tosa, 87",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/453?referer=skiquality.com"
+        },
+        {
+          "id": "2403",
+          "name": "Noleggio del Brenta Ski Planet",
+          "lat": 46.22449,
+          "lng": 10.82735,
+          "address": "Piazzale Brenta, 13 - Località Palù",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2403?referer=skiquality.com"
+        },
+        {
+          "id": "5052",
+          "name": "Sport Time Action",
+          "lat": 46.1544,
+          "lng": 10.76645,
+          "address": "Via del Gaiulin, 1",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/5052?referer=skiquality.com"
+        }
+      ]
+    },
+    "mayrhofen": {
+      "name": "Mayrhofen",
+      "center": [
+        47.1667,
+        11.8667
+      ],
+      "zoom": 13,
+      "shops": [
+        {
+          "id": "3658",
+          "name": "Greenroom Mayrhofen",
+          "lat": 47.1662,
+          "lng": 11.86532,
+          "address": "Scheulingstrasse 371",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/3658?referer=skiquality.com"
+        },
+        {
+          "id": "1994",
+          "name": "Hervis Mayrhofen Mitte",
+          "lat": 47.16668,
+          "lng": 11.86079,
+          "address": "Einfahrt Mitte 433",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1994?referer=skiquality.com"
+        },
+        {
+          "id": "4255",
+          "name": "Skischule & Skiverleih Snowsports Mayrhofen",
+          "lat": 47.16162,
+          "lng": 11.85855,
+          "address": "Tuxerstraße 714",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4255?referer=skiquality.com"
+        }
+      ]
     },
     "megeve": {
       "name": "Megève ",
@@ -3493,7 +4479,16 @@
         10.5
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "4778",
+          "name": "Nauders Aktiv³ - Skirent Nauders",
+          "lat": 46.89094,
+          "lng": 10.50256,
+          "address": "Nauders 32",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4778?referer=skiquality.com"
+        }
+      ]
     },
     "nendaz": {
       "name": "Nendaz",
@@ -3538,7 +4533,82 @@
         11.0275
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "114",
+          "name": "Ski & Schuh Mode Lohmann",
+          "lat": 46.8728,
+          "lng": 11.0292,
+          "address": "Gurglerhauptstrasse 108",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/114?referer=skiquality.com"
+        }
+      ]
+    },
+    "obertauern": {
+      "name": "Obertauern",
+      "center": [
+        47.2497,
+        13.5636
+      ],
+      "zoom": 13,
+      "shops": [
+        {
+          "id": "4150",
+          "name": "Blue Tomato Snowboardrental & Schule Obertauern",
+          "lat": 47.25119,
+          "lng": 13.54665,
+          "address": "Römerstraße 10, Talstation Sonnenbahn (P4)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4150?referer=skiquality.com"
+        },
+        {
+          "id": "2997",
+          "name": "Skiworld Sportshop - Cinderella",
+          "lat": 47.24812,
+          "lng": 13.56086,
+          "address": "Mozartgasse 1 (Hotel Cinderella)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2997?referer=skiquality.com"
+        },
+        {
+          "id": "1977",
+          "name": "Skiworld Sportshop - Hotel Marietta",
+          "lat": 47.25023,
+          "lng": 13.55486,
+          "address": "Ringstraße 8 (Hotel Marietta)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1977?referer=skiquality.com"
+        },
+        {
+          "id": "1981",
+          "name": "Skiworld Sportshop - Hotel Römerhof",
+          "lat": 47.24832,
+          "lng": 13.5578,
+          "address": "Römerstraße 41 (neben / next to Hotel Römerhof)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1981?referer=skiquality.com"
+        },
+        {
+          "id": "1976",
+          "name": "Skiworld Sportshop - Obertauern Mitte",
+          "lat": 47.24781,
+          "lng": 13.561,
+          "address": "Römerstraße 69 (neben / next to Hotel Sailer)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1976?referer=skiquality.com"
+        },
+        {
+          "id": "1980",
+          "name": "Skiworld Sportshop - Passhöhe",
+          "lat": 47.24884,
+          "lng": 13.55733,
+          "address": "Römerstraße 57 (neben / next to Hotel Alpina)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1980?referer=skiquality.com"
+        },
+        {
+          "id": "5110",
+          "name": "Sportshop Skiworld – Sportzentrum Obertauern",
+          "lat": 47.25092,
+          "lng": 13.56073,
+          "address": "Ringstraße 37",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/5110?referer=skiquality.com"
+        }
+      ]
     },
     "orcieres-merlette": {
       "name": "Orcières Merlette",
@@ -3581,7 +4651,16 @@
         11.6727
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "4669",
+          "name": "MK Rent Ortisei",
+          "lat": 46.57309,
+          "lng": 11.67516,
+          "address": "Rezia Str. 127",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4669?referer=skiquality.com"
+        }
+      ]
     },
     "oz-en-oisans": {
       "name": "Oz-en-Oisans",
@@ -3738,7 +4817,48 @@
         10.5783
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "5036",
+          "name": "CINTO SPORT",
+          "lat": 46.26049,
+          "lng": 10.58614,
+          "address": "Via Circonvallazione 12",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/5036?referer=skiquality.com"
+        },
+        {
+          "id": "5042",
+          "name": "CINTO SPORT",
+          "lat": 46.26006,
+          "lng": 10.58615,
+          "address": "Via Nazionale 17",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/5042?referer=skiquality.com"
+        },
+        {
+          "id": "7024",
+          "name": "NOLEGGIO DELBONO",
+          "lat": 46.25622,
+          "lng": 10.50943,
+          "address": "Via Corno d'Aola 30, 25056 Ponte di Legno (BS)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/7024?referer=skiquality.com"
+        },
+        {
+          "id": "456",
+          "name": "Noleggio Delpero",
+          "lat": 46.2587,
+          "lng": 10.58422,
+          "address": "Via Nazionale, 3/A",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/456?referer=skiquality.com"
+        },
+        {
+          "id": "5050",
+          "name": "Ponte di legno rent",
+          "lat": 46.25812,
+          "lng": 10.50877,
+          "address": "Piazzale Europa, 62",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/5050?referer=skiquality.com"
+        }
+      ]
     },
     "peisey-vallandry": {
       "name": "Peisey-Vallandry",
@@ -3964,6 +5084,24 @@
         }
       ]
     },
+    "ramsau-am-dachstein": {
+      "name": "Ramsau am Dachstein",
+      "center": [
+        47.4178,
+        13.6428
+      ],
+      "zoom": 13,
+      "shops": [
+        {
+          "id": "2002",
+          "name": "Skiverleih Sport Pitzer - Ramsau Kulm",
+          "lat": 47.41493,
+          "lng": 13.67557,
+          "address": "Kulm 171 (neben Feuerwehrhaus / next to firefighters)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2002?referer=skiquality.com"
+        }
+      ]
+    },
     "risoul": {
       "name": "Risoul",
       "center": [
@@ -4005,6 +5143,96 @@
           "lng": 7.207761,
           "address": "Rue du Village 50",
           "website": "https://www.alpy.com/fr/location-ski/parameters/631?referer=skiquality.com"
+        }
+      ]
+    },
+    "saalbach-hinterglemm": {
+      "name": "Saalbach-Hinterglemm",
+      "center": [
+        47.3885,
+        12.6368
+      ],
+      "zoom": 13,
+      "shops": [
+        {
+          "id": "7027",
+          "name": "ACTIV Sport",
+          "lat": 47.38976,
+          "lng": 12.63767,
+          "address": "Glemmtaler Landesstraße 556",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/7027?referer=skiquality.com"
+        },
+        {
+          "id": "43",
+          "name": "Check In Saalbach",
+          "lat": 47.39033,
+          "lng": 12.63509,
+          "address": "Talstation/valley station Schattbergbahn",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/43?referer=skiquality.com"
+        },
+        {
+          "id": "1911",
+          "name": "Gumpold Mountain Sports Hinterglemm",
+          "lat": 47.37768,
+          "lng": 12.59106,
+          "address": "Schwarzacherweg 200",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1911?referer=skiquality.com"
+        },
+        {
+          "id": "32",
+          "name": "Gumpold Rental Center Hinterglemm",
+          "lat": 47.37866,
+          "lng": 12.59548,
+          "address": "Dorfstraße 301",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/32?referer=skiquality.com"
+        },
+        {
+          "id": "2371",
+          "name": "Hansi's Best Price",
+          "lat": 47.38965,
+          "lng": 12.63679,
+          "address": "Unterdorf 353",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2371?referer=skiquality.com"
+        },
+        {
+          "id": "2111",
+          "name": "Hervis Hinterglemm Zentrum",
+          "lat": 47.37776,
+          "lng": 12.59142,
+          "address": "Schwarzacherweg 376, direkte Nähe zum Lifteinstieg, direct by the valley station",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2111?referer=skiquality.com"
+        },
+        {
+          "id": "3532",
+          "name": "Hervis Saalbach Zentrum",
+          "lat": 47.39121,
+          "lng": 12.63415,
+          "address": "Schulstraße 449, direkte Nähe zum Lifteinstieg, direct by the valley station",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/3532?referer=skiquality.com"
+        },
+        {
+          "id": "3829",
+          "name": "Ski + Board Rental by Snowacademy",
+          "lat": 47.39134,
+          "lng": 12.63675,
+          "address": "Dorfplatz 533",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/3829?referer=skiquality.com"
+        },
+        {
+          "id": "4392",
+          "name": "Ski Rent Discount Saalbach",
+          "lat": 47.39046,
+          "lng": 12.63786,
+          "address": "Skischulstrasse 405",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4392?referer=skiquality.com"
+        },
+        {
+          "id": "2474",
+          "name": "Sport Embacher",
+          "lat": 47.36622,
+          "lng": 12.73524,
+          "address": "Dorfplatz 154",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2474?referer=skiquality.com"
         }
       ]
     },
@@ -4425,7 +5653,24 @@
         6.8572
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "5066",
+          "name": "Allemand Sport Hire & Shop",
+          "lat": 45.02474,
+          "lng": 6.8453,
+          "address": "Frazione Jouvenceaux, 105",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/5066?referer=skiquality.com"
+        },
+        {
+          "id": "418",
+          "name": "Maison Clataud Sport",
+          "lat": 45.02669,
+          "lng": 6.85833,
+          "address": "Piazza Assietta 16",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/418?referer=skiquality.com"
+        }
+      ]
     },
     "savognin": {
       "name": "Savognin",
@@ -4442,6 +5687,72 @@
           "lng": 9.591912,
           "address": "Veia Sandeilas 14",
           "website": "https://www.alpy.com/fr/location-ski/parameters/3790?referer=skiquality.com"
+        }
+      ]
+    },
+    "schladming": {
+      "name": "Schladming",
+      "center": [
+        47.3928,
+        13.6878
+      ],
+      "zoom": 13,
+      "shops": [
+        {
+          "id": "4149",
+          "name": "Blue Tomato Snowboardrental Schladming",
+          "lat": 47.39091,
+          "lng": 13.68908,
+          "address": "Parkgasse  73",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4149?referer=skiquality.com"
+        },
+        {
+          "id": "3537",
+          "name": "Hervis Schladming",
+          "lat": 47.39394,
+          "lng": 13.68742,
+          "address": "Erzherzog-Johann-Straße 779",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/3537?referer=skiquality.com"
+        },
+        {
+          "id": "1941",
+          "name": "Sport 2000 Rankl",
+          "lat": 47.39326,
+          "lng": 13.69249,
+          "address": "Coburgstraße 53 (gegenüber Talstation/opposite valley station Planai)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1941?referer=skiquality.com"
+        },
+        {
+          "id": "1208",
+          "name": "Sport Tritscher",
+          "lat": 47.3904,
+          "lng": 13.6778,
+          "address": "Planai-West, Golden-Jet",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1208?referer=skiquality.com"
+        },
+        {
+          "id": "58",
+          "name": "Sport Tritscher",
+          "lat": 47.38345,
+          "lng": 13.66974,
+          "address": "Rohrmoosstrasse 134",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/58?referer=skiquality.com"
+        },
+        {
+          "id": "60",
+          "name": "Sport Tritscher",
+          "lat": 47.39273,
+          "lng": 13.69237,
+          "address": "Planai Olympic, Coburgstrasse 707",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/60?referer=skiquality.com"
+        },
+        {
+          "id": "3993",
+          "name": "Veith Sport",
+          "lat": 47.3823,
+          "lng": 13.6684,
+          "address": "Rohrmoosstrasse 91",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/3993?referer=skiquality.com"
         }
       ]
     },
@@ -4478,6 +5789,24 @@
           "lng": 10.299597,
           "address": "Stradun 328A 7550 Scuol",
           "website": "https://www.alpy.com/fr/location-ski/parameters/4218?referer=skiquality.com"
+        }
+      ]
+    },
+    "seefeld": {
+      "name": "Seefeld",
+      "center": [
+        47.3294,
+        11.1854
+      ],
+      "zoom": 13,
+      "shops": [
+        {
+          "id": "2094",
+          "name": "Fun Sport Frank",
+          "lat": 47.32937,
+          "lng": 11.18518,
+          "address": "Klosterstrasse 608",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2094?referer=skiquality.com"
         }
       ]
     },
@@ -4650,7 +5979,40 @@
         6.8775
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "4795",
+          "name": "Passet Sport",
+          "lat": 44.95704,
+          "lng": 6.88012,
+          "address": "Via Pinerolo, 3",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4795?referer=skiquality.com"
+        },
+        {
+          "id": "2817",
+          "name": "Rent and Go Kandahar",
+          "lat": 44.95753,
+          "lng": 6.87909,
+          "address": "Via Pinerolo, 8",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2817?referer=skiquality.com"
+        },
+        {
+          "id": "419",
+          "name": "Rent and Go Sestriere",
+          "lat": 44.95703,
+          "lng": 6.8805,
+          "address": "Via Pinerolo, 2",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/419?referer=skiquality.com"
+        },
+        {
+          "id": "4763",
+          "name": "Tecnosport Sestriere",
+          "lat": 44.95841,
+          "lng": 6.88219,
+          "address": "Via Pinerolo 16/b",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4763?referer=skiquality.com"
+        }
+      ]
     },
     "sixt-fer-a-cheval": {
       "name": "Sixt-Fer-à-Cheval ",
@@ -4670,6 +6032,64 @@
         }
       ]
     },
+    "skiwelt-wilder-kaiser": {
+      "name": "SkiWelt Wilder Kaiser",
+      "center": [
+        47.5133,
+        12.3044
+      ],
+      "zoom": 13,
+      "shops": [
+        {
+          "id": "2722",
+          "name": "Schuh-Sport Günther",
+          "lat": 47.51393,
+          "lng": 12.30375,
+          "address": "Birkenweg 23",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2722?referer=skiquality.com"
+        },
+        {
+          "id": "2000",
+          "name": "Skicenter AU Sport",
+          "lat": 47.49951,
+          "lng": 12.19742,
+          "address": "Stampfanger 7",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2000?referer=skiquality.com"
+        },
+        {
+          "id": "2535",
+          "name": "Skischule & Skiverleih Ellmau Hartkaiser",
+          "lat": 47.51282,
+          "lng": 12.30507,
+          "address": "Kapellenweg 8",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2535?referer=skiquality.com"
+        },
+        {
+          "id": "3967",
+          "name": "Skiverleih Itter",
+          "lat": 47.48578,
+          "lng": 12.16313,
+          "address": "Alte Bundesstrasse 3",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/3967?referer=skiquality.com"
+        },
+        {
+          "id": "68",
+          "name": "Sport Fuchs",
+          "lat": 47.44967,
+          "lng": 12.24339,
+          "address": "Liftweg 1",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/68?referer=skiquality.com"
+        },
+        {
+          "id": "1958",
+          "name": "Sportshop Rainer",
+          "lat": 47.52791,
+          "lng": 12.25073,
+          "address": "Dorf 29",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1958?referer=skiquality.com"
+        }
+      ]
+    },
     "solden": {
       "name": "Sölden",
       "center": [
@@ -4677,7 +6097,64 @@
         11.0075
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "129",
+          "name": "Clever & Sporty",
+          "lat": 46.96903,
+          "lng": 11.00817,
+          "address": "Dorfstraße 78",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/129?referer=skiquality.com"
+        },
+        {
+          "id": "1819",
+          "name": "Sport Brugger Gaislachkoglbahn Talstation",
+          "lat": 46.95854,
+          "lng": 11.00969,
+          "address": "Dorfstraße 125, Gaislachkoglbahn Talstation/valley station",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1819?referer=skiquality.com"
+        },
+        {
+          "id": "130",
+          "name": "Sport Brugger Giggijoch Talstation/valley station",
+          "lat": 46.97253,
+          "lng": 11.00958,
+          "address": "Dorfstraße 42",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/130?referer=skiquality.com"
+        },
+        {
+          "id": "87",
+          "name": "Sport Brugger Hochsölden",
+          "lat": 46.97751,
+          "lng": 10.98423,
+          "address": "Hochsöldenstrasse 10",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/87?referer=skiquality.com"
+        },
+        {
+          "id": "1986",
+          "name": "Sporthütte Fiegl Gaislachkoglbahn",
+          "lat": 46.9594,
+          "lng": 11.00943,
+          "address": "Dorfstraße 119 - Gaislachkoglbahn-Talstation (valley station)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1986?referer=skiquality.com"
+        },
+        {
+          "id": "1985",
+          "name": "Sporthütte Fiegl Innerwald",
+          "lat": 46.96371,
+          "lng": 11.00449,
+          "address": "Unterwaldstraße 8/H2",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1985?referer=skiquality.com"
+        },
+        {
+          "id": "136",
+          "name": "Sportlife Brugger Zentrum Shuttle Talstation",
+          "lat": 46.96644,
+          "lng": 11.00703,
+          "address": "Dorfstrasse 98, Zentrum Shuttle Talstation/valley station",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/136?referer=skiquality.com"
+        }
+      ]
     },
     "soldeu": {
       "name": "Soldeu",
@@ -4720,7 +6197,90 @@
         10.2683
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "2110",
+          "name": "Hervis St. Anton Zentrum",
+          "lat": 47.1297,
+          "lng": 10.26657,
+          "address": "Dorfstraße 56 - 58, direct by the lift station and 5 min to go to Park Place",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2110?referer=skiquality.com"
+        },
+        {
+          "id": "4286",
+          "name": "INTERSPORT Arlberg – St. Christoph",
+          "lat": 47.12731,
+          "lng": 10.21304,
+          "address": "Hospiz Hotel",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4286?referer=skiquality.com"
+        },
+        {
+          "id": "140",
+          "name": "JENNEWEIN pure sports",
+          "lat": 47.12707,
+          "lng": 10.26367,
+          "address": "Dorfstrasse 2",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/140?referer=skiquality.com"
+        },
+        {
+          "id": "138",
+          "name": "JENNEWEIN pure sports in Dorf",
+          "lat": 47.12797,
+          "lng": 10.26371,
+          "address": "Galzig Talstation/valley station (Hotel Anton)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/138?referer=skiquality.com"
+        },
+        {
+          "id": "137",
+          "name": "JENNEWEIN pure sports in Nasserein",
+          "lat": 47.13493,
+          "lng": 10.27302,
+          "address": "Nassereinbahn Talstation/valley station",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/137?referer=skiquality.com"
+        },
+        {
+          "id": "139",
+          "name": "JENNEWEIN pure sports Testcenter Galzig",
+          "lat": 47.13059,
+          "lng": 10.23064,
+          "address": "Galzig Talcenter (Galzigbahn Bergstation/mountain station)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/139?referer=skiquality.com"
+        }
+      ]
+    },
+    "st-johann-in-tirol": {
+      "name": "St. Johann in Tirol",
+      "center": [
+        47.5236,
+        12.4253
+      ],
+      "zoom": 13,
+      "shops": [
+        {
+          "id": "1996",
+          "name": "Hervis St. Johann in Tirol",
+          "lat": 47.52111,
+          "lng": 12.42666,
+          "address": "Speckbacherstraße 10",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1996?referer=skiquality.com"
+        },
+        {
+          "id": "143",
+          "name": "Skiverleih Simon Egger",
+          "lat": 47.51622,
+          "lng": 12.42131,
+          "address": "Speckbacherstrasse 75",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/143?referer=skiquality.com"
+        },
+        {
+          "id": "144",
+          "name": "Skiverleih Simon Egger",
+          "lat": 47.51905,
+          "lng": 12.42451,
+          "address": "Speckbacherstraße 41a",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/144?referer=skiquality.com"
+        }
+      ]
     },
     "super-besse": {
       "name": "Super Besse",
@@ -4952,7 +6512,88 @@
         11.6714
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "2151",
+          "name": "Gross Sport",
+          "lat": 46.43027,
+          "lng": 11.68816,
+          "address": "Madona da l'aiut, 2",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2151?referer=skiquality.com"
+        },
+        {
+          "id": "2363",
+          "name": "La Zondra",
+          "lat": 46.47349,
+          "lng": 11.77602,
+          "address": "Streda de Ciampac 27",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2363?referer=skiquality.com"
+        },
+        {
+          "id": "4060",
+          "name": "Marvinski",
+          "lat": 46.47763,
+          "lng": 11.74118,
+          "address": "streda do' Ruf 6",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4060?referer=skiquality.com"
+        },
+        {
+          "id": "1056",
+          "name": "Northland",
+          "lat": 46.47371,
+          "lng": 11.77401,
+          "address": "Strada del Piz 17",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1056?referer=skiquality.com"
+        },
+        {
+          "id": "1933",
+          "name": "Peak Sport Adventure",
+          "lat": 46.4743,
+          "lng": 11.77468,
+          "address": "Streda de Pareda, 79",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1933?referer=skiquality.com"
+        },
+        {
+          "id": "4239",
+          "name": "Rightfeeling Ski Rent and Shop",
+          "lat": 46.47546,
+          "lng": 11.77338,
+          "address": "Streda de dolavila 27/29",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4239?referer=skiquality.com"
+        },
+        {
+          "id": "7021",
+          "name": "Ski Center Vajolet",
+          "lat": 46.43,
+          "lng": 11.69049,
+          "address": "Strada de Meida 62, 38036 Pozza di Fassa (TN), Italy",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/7021?referer=skiquality.com"
+        },
+        {
+          "id": "4234",
+          "name": "Skirentgiuliani",
+          "lat": 46.3952,
+          "lng": 11.66716,
+          "address": "Stradoun de Fascia, 7,",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4234?referer=skiquality.com"
+        },
+        {
+          "id": "2353",
+          "name": "Sport and Fun Val di Fassa by Lo Conte Simone",
+          "lat": 46.47642,
+          "lng": 11.74195,
+          "address": "Streda Pent de Sera, 9",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2353?referer=skiquality.com"
+        },
+        {
+          "id": "1152",
+          "name": "Tony Sport",
+          "lat": 46.41972,
+          "lng": 11.67177,
+          "address": "Strada Rezia 11",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1152?referer=skiquality.com"
+        }
+      ]
     },
     "val-di-sole": {
       "name": "Val di Sole",
@@ -4961,7 +6602,24 @@
         10.7536
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "3591",
+          "name": "Montelli Sport",
+          "lat": 46.35563,
+          "lng": 10.66283,
+          "address": "Via dei Cavai, 1",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/3591?referer=skiquality.com"
+        },
+        {
+          "id": "1754",
+          "name": "Vegher Sport",
+          "lat": 46.31126,
+          "lng": 10.75857,
+          "address": "Via Nazionale, 15",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1754?referer=skiquality.com"
+        }
+      ]
     },
     "val-disere": {
       "name": "Val d'Isère ",
@@ -5060,7 +6718,56 @@
         11.7749
       ],
       "zoom": 13,
-      "shops": []
+      "shops": [
+        {
+          "id": "4684",
+          "name": "M.K. Rent Center",
+          "lat": 46.55783,
+          "lng": 11.72428,
+          "address": "Via Dursan 52",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4684?referer=skiquality.com"
+        },
+        {
+          "id": "4240",
+          "name": "M.K. Rent Monte Pana",
+          "lat": 46.55117,
+          "lng": 11.71672,
+          "address": "Via Pana 45",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4240?referer=skiquality.com"
+        },
+        {
+          "id": "4241",
+          "name": "M.K. Rent Soriva",
+          "lat": 46.55884,
+          "lng": 11.7272,
+          "address": "Via Dursan 91",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4241?referer=skiquality.com"
+        },
+        {
+          "id": "4674",
+          "name": "Rental - Shop & Service Selva",
+          "lat": 46.55545,
+          "lng": 11.75515,
+          "address": "Via La Selva, 3",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4674?referer=skiquality.com"
+        },
+        {
+          "id": "3965",
+          "name": "Top Ski Rental",
+          "lat": 46.55242,
+          "lng": 11.76386,
+          "address": "Streda Mëisules 283 - Via Meisules, 283",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/3965?referer=skiquality.com"
+        },
+        {
+          "id": "442",
+          "name": "Top Ski Rental",
+          "lat": 46.55683,
+          "lng": 11.75002,
+          "address": "Meisules Straße 251 - Via Meisules, 251",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/442?referer=skiquality.com"
+        }
+      ]
     },
     "val-thorens": {
       "name": "Val Thorens ",
@@ -5478,6 +7185,125 @@
         }
       ]
     },
+    "westendorf": {
+      "name": "Westendorf",
+      "center": [
+        47.4317,
+        12.2117
+      ],
+      "zoom": 13,
+      "shops": [
+        {
+          "id": "1953",
+          "name": "Dieters Sportshop",
+          "lat": 47.43279,
+          "lng": 12.21681,
+          "address": "Dorfstraße 16",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1953?referer=skiquality.com"
+        },
+        {
+          "id": "2126",
+          "name": "RENThier Sportshop",
+          "lat": 47.42762,
+          "lng": 12.21385,
+          "address": "Bergliftstraße 18 (Alpenrosenbahn Talstation / valley station)",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2126?referer=skiquality.com"
+        }
+      ]
+    },
+    "wildschoenau": {
+      "name": "Wildschönau",
+      "center": [
+        47.4517,
+        12.0444
+      ],
+      "zoom": 13,
+      "shops": []
+    },
+    "zell-am-see-kaprun": {
+      "name": "Zell am See-Kaprun",
+      "center": [
+        47.3242,
+        12.798
+      ],
+      "zoom": 13,
+      "shops": [
+        {
+          "id": "1999",
+          "name": "Discount Rental",
+          "lat": 47.32439,
+          "lng": 12.79893,
+          "address": "Sebastian Hörl Strasse 7",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1999?referer=skiquality.com"
+        },
+        {
+          "id": "2112",
+          "name": "Hervis Kaprun Zentrum",
+          "lat": 47.27318,
+          "lng": 12.75839,
+          "address": "Siegmund-Thun Straße 22, direkte Nähe zum Lifteinstieg, direct by the valley station",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2112?referer=skiquality.com"
+        },
+        {
+          "id": "1997",
+          "name": "Hervis Zell am See Zentrum",
+          "lat": 47.32371,
+          "lng": 12.79468,
+          "address": "Schmittenstraße 1, direkte Nähe zum Lifteinstieg, direct by the valley station",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/1997?referer=skiquality.com"
+        },
+        {
+          "id": "7015",
+          "name": "SkiPro Kaprun",
+          "lat": 47.27041,
+          "lng": 12.75612,
+          "address": "Nikolaus-Gassner-Straße 8, 5710 Kaprun",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/7015?referer=skiquality.com"
+        },
+        {
+          "id": "7014",
+          "name": "SkiPro Zell am See",
+          "lat": 47.3239,
+          "lng": 12.7967,
+          "address": "Dreifaltigkeitsgasse 6, 5700 Zell am See",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/7014?referer=skiquality.com"
+        },
+        {
+          "id": "7023",
+          "name": "Sport Glaser Kaprun",
+          "lat": 47.27329,
+          "lng": 12.75865,
+          "address": "Sigmund-Thun-Straße 20, 5710 Kaprun",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/7023?referer=skiquality.com"
+        }
+      ]
+    },
+    "zell-am-ziller": {
+      "name": "Zell am Ziller",
+      "center": [
+        47.2283,
+        11.8831
+      ],
+      "zoom": 13,
+      "shops": [
+        {
+          "id": "2521",
+          "name": "Hartl Sport",
+          "lat": 47.30305,
+          "lng": 11.87302,
+          "address": "Landstrasse 7",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2521?referer=skiquality.com"
+        },
+        {
+          "id": "4780",
+          "name": "Skiverleih Pro Zell",
+          "lat": 47.23388,
+          "lng": 11.87767,
+          "address": "Zellbergeben 38",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/4780?referer=skiquality.com"
+        }
+      ]
+    },
     "zermatt": {
       "name": "Zermatt",
       "center": [
@@ -5501,6 +7327,24 @@
           "lng": 7.748689,
           "address": "Hofmattstrasse 9",
           "website": "https://www.alpy.com/fr/location-ski/parameters/4155?referer=skiquality.com"
+        }
+      ]
+    },
+    "zillertal-arena": {
+      "name": "Zillertal Arena",
+      "center": [
+        47.2278,
+        12.0028
+      ],
+      "zoom": 13,
+      "shops": [
+        {
+          "id": "2060",
+          "name": "LUCKY`s Skiverleih",
+          "lat": 47.24869,
+          "lng": 12.12067,
+          "address": "Königsleiten 78",
+          "website": "https://www.alpy.com/fr/location-ski/parameters/2060?referer=skiquality.com"
         }
       ]
     },
