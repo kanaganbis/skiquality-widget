@@ -1,18 +1,38 @@
 {
+  "3-zinnen-dolomites": [
+    "2149",
+    "495",
+    "4299"
+  ],
   "aillon-margeriaz": [
     "4318"
   ],
   "albiez-montrond": [
     "129"
   ],
+  "alpbach": [
+    "111",
+    "1112"
+  ],
   "alpe-dhuez": [
     "131"
+  ],
+  "alta-badia": [
+    "2107",
+    "2118",
+    "4386",
+    "4387",
+    "717",
+    "718"
   ],
   "andermatt": [
     "307"
   ],
   "anzere": [
     "544"
+  ],
+  "arabba-marmolada": [
+    "255"
   ],
   "areches-beaufort": [
     "134"
@@ -38,6 +58,13 @@
   "avoriaz": [
     "193"
   ],
+  "bad-gastein": [
+    "121",
+    "377"
+  ],
+  "bardonecchia": [
+    "256"
+  ],
   "bernex": [
     "141"
   ],
@@ -46,6 +73,14 @@
   ],
   "bettmeralp": [
     "305"
+  ],
+  "bormio": [
+    "252",
+    "253"
+  ],
+  "breuil-cervinia": [
+    "257",
+    "628"
   ],
   "briancon": [
     "149"
@@ -70,6 +105,9 @@
   "champex-lac": [
     "4022"
   ],
+  "champoluc": [
+    "286"
+  ],
   "chamrousse": [
     "147",
     "691",
@@ -78,13 +116,23 @@
   "chatel": [
     "194"
   ],
+  "claviere": [
+    "302",
+    "610"
+  ],
   "combloux": [
     "150"
+  ],
+  "cortina-d-ampezzo": [
+    "260"
   ],
   "courchevel": [
     "201",
     "202",
     "489"
+  ],
+  "courmayeur": [
+    "261"
   ],
   "crans-montana": [
     "312"
@@ -105,8 +153,17 @@
   "espace-roc-denfer": [
     "556"
   ],
+  "flachau": [
+    "31",
+    "35"
+  ],
   "flaine": [
     "180"
+  ],
+  "folgarida-marilleva": [
+    "301",
+    "2330",
+    "2332"
   ],
   "font-romeu": [
     "156",
@@ -114,6 +171,12 @@
     "485",
     "545",
     "712"
+  ],
+  "galtur": [
+    "113"
+  ],
+  "gerlos": [
+    "61"
   ],
   "gourette": [
     "187",
@@ -131,11 +194,44 @@
   "hauteluce-val-joly": [
     "198"
   ],
+  "hintertux": [
+    "419"
+  ],
+  "hopfgarten": [
+    "388"
+  ],
+  "innsbruck-axamer-lizum": [
+    "48",
+    "387"
+  ],
+  "ischgl": [
+    "110",
+    "117"
+  ],
   "isola2000": [
     "161"
   ],
+  "kaltenbach-hochzillertal": [
+    "59",
+    "58"
+  ],
+  "kirchberg": [
+    "66"
+  ],
+  "kitzbuehel": [
+    "67"
+  ],
   "klosters": [
     "329"
+  ],
+  "kronplatz": [
+    "277",
+    "278",
+    "2172",
+    "4371"
+  ],
+  "kuhtai": [
+    "55"
   ],
   "la-chapelle-dabondance": [
     "178"
@@ -177,6 +273,9 @@
   "la-tania": [
     "177"
   ],
+  "la-thuile": [
+    "279"
+  ],
   "la-toussuire": [
     "199"
   ],
@@ -197,6 +296,10 @@
   ],
   "le-mont-dore": [
     "483"
+  ],
+  "lech-zurs-am-arlberg": [
+    "390",
+    "97"
   ],
   "lenk-im-simmental": [
     "331"
@@ -249,6 +352,16 @@
   "leysin": [
     "333"
   ],
+  "livigno": [
+    "280"
+  ],
+  "madonna-di-campiglio": [
+    "282",
+    "611"
+  ],
+  "mayrhofen": [
+    "62"
+  ],
   "megeve": [
     "152"
   ],
@@ -279,18 +392,34 @@
   "morzine": [
     "196"
   ],
+  "nauders": [
+    "78"
+  ],
   "nendaz": [
     "1866"
   ],
   "notre-dame-du-pre": [],
+  "obergurgl-hochgurgl": [
+    "72"
+  ],
+  "obertauern": [
+    "32"
+  ],
   "orcieres-merlette": [
     "215"
+  ],
+  "ortisei": [
+    "274"
   ],
   "oz-en-oisans": [
     "132"
   ],
   "pas-de-la-casa": [
     "506"
+  ],
+  "passo-tonale": [
+    "3076",
+    "3069"
   ],
   "peisey-vallandry": [
     "216",
@@ -316,11 +445,19 @@
   "puy-saint-vincent": [
     "539"
   ],
+  "ramsau-am-dachstein": [
+    "12"
+  ],
   "risoul": [
     "163"
   ],
   "rougemont": [
     "554"
+  ],
+  "saalbach-hinterglemm": [
+    "43",
+    "122",
+    "836"
   ],
   "saas-fee": [
     "341"
@@ -363,14 +500,24 @@
     "182",
     "183"
   ],
+  "sauze-d-oulx": [
+    "303"
+  ],
   "savognin": [
     "344"
+  ],
+  "schladming": [
+    "11",
+    "10"
   ],
   "schoenried": [
     "345"
   ],
   "scuol": [
     "346"
+  ],
+  "seefeld": [
+    "49"
   ],
   "serre-chevalier": [
     "157",
@@ -385,11 +532,32 @@
     "727",
     "3026"
   ],
+  "sestriere": [
+    "304"
+  ],
   "sixt-fer-a-cheval": [
     "476"
   ],
+  "skiwelt-wilder-kaiser": [
+    "64",
+    "92",
+    "95",
+    "371",
+    "399"
+  ],
+  "solden": [
+    "71",
+    "91"
+  ],
   "soldeu": [
     "507"
+  ],
+  "st-anton-am-arlberg": [
+    "80",
+    "645"
+  ],
+  "st-johann-in-tirol": [
+    "68"
   ],
   "super-besse": [
     "230"
@@ -405,9 +573,28 @@
     "241",
     "3991"
   ],
+  "val-di-fassa": [
+    "268",
+    "269",
+    "496",
+    "4343",
+    "2304"
+  ],
+  "val-di-sole": [
+    "301",
+    "2330",
+    "2332",
+    "2346",
+    "4305"
+  ],
   "val-disere": [
     "243",
     "664"
+  ],
+  "val-gardena": [
+    "273",
+    "274",
+    "275"
   ],
   "val-thorens": [
     "208"
@@ -450,8 +637,23 @@
   "villars-sur-ollon": [
     "1773"
   ],
+  "westendorf": [
+    "65"
+  ],
+  "zell-am-see-kaprun": [
+    "402",
+    "38"
+  ],
+  "zell-am-ziller": [
+    "1161",
+    "1156"
+  ],
   "zermatt": [
     "353"
+  ],
+  "zillertal-arena": [
+    "61",
+    "400"
   ],
   "zweisimmen": [
     "325"
